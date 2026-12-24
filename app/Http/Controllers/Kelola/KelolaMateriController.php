@@ -64,8 +64,8 @@ class KelolaMateriController extends Controller
 
     public function impor(Request $r, ImporMateri $impor): RedirectResponse
     {
-        $r->validate(['berkas' => ['required', 'file', 'max:4096']]);
-        $h = $impor->jalankan($r->file('berkas')->get());
+        $r->validate(['berkas' => ['nullable', 'required_without:teks', 'file', 'max:4096'], 'teks' => ['nullable', 'string', 'max:4000000']]);
+        $h = $impor->jalankan($r->hasFile('berkas') ? $r->file('berkas')->get() : $r->input('teks'));
 
         return redirect('/kelola')->with('pesan', "Impor selesai: {$h['baru']} baru, {$h['berubah']} diperbarui, {$h['tetap']} tidak berubah. Materi baru masih draf.");
     }

@@ -132,4 +132,12 @@ class MateriTest extends TestCase
         $this->put("/kelola/materi/{$b->id}", array_merge($data, ['judul' => 'Baru', 'peninjau' => 'Bidan A', 'ditinjau_pada' => '2020-01-01']))->assertSessionHas('peringatan');
         $this->assertSame('draf', $b->fresh()->status);
     }
+
+    public function test_impor_lewat_teks_tempel(): void
+    {
+        $this->actingAs(User::factory()->create());
+        $this->post('/kelola/impor', [])->assertSessionHasErrors('berkas');
+        $this->post('/kelola/impor', ['teks' => $this->berkas($this->baris())])->assertSessionHasNoErrors();
+        $this->assertSame(1, Materi::count());
+    }
 }

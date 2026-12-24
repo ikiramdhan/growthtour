@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'required_without' => 'Pilih file atau tempel isinya dulu.',
     'required' => ':attribute wajib diisi.', 'email' => ':attribute harus berupa alamat email.', 'integer' => ':attribute harus berupa angka bulat.',
     'string' => ':attribute harus berupa teks.', 'array' => ':attribute harus berupa daftar.', 'json' => ':attribute bukan JSON yang benar. Periksa koma dan tanda kutipnya.',
     'present' => ':attribute harus ada.', 'in' => ':attribute tidak dikenal.', 'regex' => 'Format :attribute salah.', 'distinct' => ':attribute dobel.', 'url' => ':attribute harus berupa tautan https.',
