@@ -43,6 +43,7 @@ class KelolaMateriController extends Controller
             'ditinjau_pada' => ['nullable', 'date_format:Y-m-d', 'before_or_equal:today'],
             'status' => ['required', Rule::in(['draf', 'terbit'])],
         ]);
+        $data['tanpa_tinjauan'] = $materi->bolehTanpaTinjauan() && $r->boolean('tanpa_tinjauan');
         $data['isi'] = json_decode($data['isi'], true);
         if (! is_array($data['isi'])) {
             throw ValidationException::withMessages(['isi' => 'Isi harus berupa objek JSON.']);
@@ -56,7 +57,7 @@ class KelolaMateriController extends Controller
             throw ValidationException::withMessages(['status' => $e->getMessage()]);
         }
         if ($diminta === 'terbit' && $materi->status !== 'terbit') {
-            return redirect("/kelola/materi/{$materi->id}")->with('peringatan', 'Isi berubah, jadi materi kembali menjadi draf. Isi nama peninjau dan tanggal tinjauan baru untuk menerbitkannya.');
+            return redirect("/kelola/materi/{$materi->id}")->with('peringatan', 'Isi berubah, jadi materi kembali menjadi draf. Tinjau lagi, lalu terbitkan ulang.');
         }
 
         return redirect("/kelola/materi/{$materi->id}")->with('pesan', 'Tersimpan.');

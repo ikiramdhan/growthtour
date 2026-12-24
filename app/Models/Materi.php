@@ -12,21 +12,21 @@ class Materi extends Model
 
     protected $table = 'materi';
 
-    protected $fillable = ['kunci', 'jenis', 'judul', 'usia_min', 'usia_maks', 'isi', 'sumber', 'penyusun', 'peninjau', 'ditinjau_pada', 'status'];
+    protected $fillable = ['kunci', 'jenis', 'judul', 'usia_min', 'usia_maks', 'isi', 'sumber', 'penyusun', 'peninjau', 'ditinjau_pada', 'tanpa_tinjauan', 'status'];
 
-    protected $attributes = ['status' => 'draf'];
+    protected $attributes = ['status' => 'draf', 'tanpa_tinjauan' => false];
 
     protected function casts(): array
     {
-        return ['isi' => 'array', 'sumber' => 'array', 'usia_min' => 'integer', 'usia_maks' => 'integer', 'ditinjau_pada' => 'date:Y-m-d'];
+        return ['isi' => 'array', 'sumber' => 'array', 'usia_min' => 'integer', 'usia_maks' => 'integer', 'ditinjau_pada' => 'date:Y-m-d', 'tanpa_tinjauan' => 'boolean'];
     }
 
     protected static function booted(): void
     {
         static::saving(function (Materi $m) {
             // Isi yang berubah tanpa tanggal tinjauan baru berarti belum ditinjau lagi.
-            if ($m->exists && $m->perluPeninjau() && $m->isDirty(['judul', 'usia_min', 'usia_maks', 'isi', 'sumber']) && ! $m->isDirty('ditinjau_pada')) {
-                $m->forceFill(['peninjau' => null, 'ditinjau_pada' => null, 'status' => 'draf']);
+            if ($m->exists && $m->perluPeninjau() && $m->isDirty(['judul', 'usia_min', 'usia_maks', 'isi', 'sumber']) && ! $m->isDirty(['ditinjau_pada', 'tanpa_tinjauan'])) {
+                $m->forceFill(['peninjau' => null, 'ditinjau_pada' => null, 'tanpa_tinjauan' => false, 'status' => 'draf']);
             }
             if ($m->status === 'terbit' && $kurang = $m->kekurangan()) {
                 throw new DomainException('Belum bisa terbit: '.implode(', ', $kurang).'.');
@@ -39,11 +39,17 @@ class Materi extends Model
         return $this->jenis !== 'aktivitas';
     }
 
+    /** Pemilik boleh menerbitkan tanpa tinjauan, dengan label terbuka di aplikasi. Resep tidak pernah boleh. */
+    public function bolehTanpaTinjauan(): bool
+    {
+        return $this->perluPeninjau() && $this->jenis !== 'resep';
+    }
+
     /** @return list<string> */
     public function kekurangan(): array
     {
         $kurang = [];
-        if ($this->perluPeninjau()) {
+        if ($this->perluPeninjau() && ! ($this->tanpa_tinjauan && $this->bolehTanpaTinjauan())) {
             if (blank($this->peninjau)) {
                 $kurang[] = 'nama peninjau kosong';
             }
@@ -71,6 +77,6 @@ class Materi extends Model
     {
         $q->where('status', 'terbit')->where(fn (Builder $q) => $q->where('jenis', 'aktivitas')->orWhere(
             fn (Builder $q) => $q->whereNotNull('peninjau')->where('peninjau', '!=', '')->whereNotNull('ditinjau_pada')
-        ));
+        )->orWhere(fn (Builder $q) => $q->where('tanpa_tinjauan', true)->where('jenis', '!=', 'resep')));
     }
 }

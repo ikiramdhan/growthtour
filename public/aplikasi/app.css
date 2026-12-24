@@ -54,6 +54,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .hasil{display:grid;gap:14px}.hasil h2{margin:0}.hasil .dua button,.tab3 button{min-height:50px;border-radius:25px;border:2px solid var(--garis);background:#fff;font-weight:700}
 .hasil button[aria-pressed=true],.tab3 button[aria-pressed=true]{background:var(--ungu);border-color:var(--ungu);color:#fff}
 .bahan li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--garis)}
+.sumber.belum summary{color:#8a4b00;font-weight:600}
 .sumber{font-size:14px;color:var(--redup)}.sumber summary{min-height:44px;display:flex;align-items:center;text-decoration:underline;cursor:pointer}.sumber li{padding:4px 0;overflow-wrap:anywhere}
 /* Tab lain */
 .kepala-tab{background:linear-gradient(180deg,#b9b2ff,#ffe6d6 88%,var(--dasar))}.judul-tab{display:flex;justify-content:space-between;align-items:end;padding:0 20px;height:110px}.judul-tab h1{font-size:38px;padding-bottom:18px}.maskot-tab{height:106px;width:auto}

@@ -140,4 +140,21 @@ class MateriTest extends TestCase
         $this->post('/kelola/impor', ['teks' => $this->berkas($this->baris())])->assertSessionHasNoErrors();
         $this->assertSame(1, Materi::count());
     }
+
+    public function test_terbit_tanpa_tinjauan_hanya_untuk_selain_resep(): void
+    {
+        $b = Materi::create($this->baris('bahaya'));
+        $b->update(['status' => 'terbit', 'tanpa_tinjauan' => true]);
+        $r = Materi::create($this->baris('resep'));
+        $this->assertThrows(fn () => $r->update(['status' => 'terbit', 'tanpa_tinjauan' => true]), DomainException::class);
+        Materi::where('jenis', 'resep')->update(['status' => 'terbit', 'tanpa_tinjauan' => true]);
+        $this->getJson('/api/materi')->assertJsonCount(1, 'materi')->assertJsonPath('materi.0.peninjau', null);
+        $b->fresh()->update(['judul' => 'Berubah']);
+        $this->assertSame('draf', $b->fresh()->status);
+        $this->actingAs(User::factory()->create());
+        $data = ['judul' => 'Berubah', 'usia_min' => 6, 'usia_maks' => 9, 'isi' => json_encode($b->isi), 'status' => 'terbit', 'tanpa_tinjauan' => '1'];
+        $this->put("/kelola/materi/{$b->id}", $data)->assertSessionHasNoErrors();
+        $this->assertSame('terbit', $b->fresh()->status);
+        $this->put("/kelola/materi/{$r->id}", array_merge($data, ['isi' => json_encode($r->isi)]))->assertSessionHasErrors('status');
+    }
 }
