@@ -1,6 +1,6 @@
 // Menyimpan kerangka aplikasi supaya tetap terbuka tanpa internet, termasuk halaman tanda bahaya.
 // Naikkan VERSI setiap kali isi public/aplikasi atau public/gambar berubah.
-const VERSI = 'gt-3';
+const VERSI = 'gt-4';
 const KERANGKA = [
   "/",
   "/manifest.webmanifest",
@@ -37,7 +37,15 @@ const KERANGKA = [
   "/gambar/sapa.webp",
   "/gambar/sendok.webp",
   "/gambar/tanaman.webp",
-  "/gambar/tidur.webp"
+  "/gambar/tidur.webp",
+  "/gambar/awan.webp",
+  "/gambar/ikan.webp",
+  "/gambar/kura.webp",
+  "/gambar/mobil.webp",
+  "/gambar/pesawat.webp",
+  "/gambar/senter.webp",
+  "/gambar/sikat.webp",
+  "/gambar/topi.webp"
 ];
 addEventListener('install', (e) => { e.waitUntil(caches.open(VERSI).then((c) => c.addAll(KERANGKA.map((u) => new Request(u, { cache: 'reload' })))).then(() => skipWaiting())); });
 addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x.startsWith('gt-') && x !== VERSI).map((x) => caches.delete(x)))).then(() => clients.claim())); });

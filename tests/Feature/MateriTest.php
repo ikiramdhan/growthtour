@@ -169,4 +169,16 @@ class MateriTest extends TestCase
         $this->assertSame(14, Materi::where('jenis', 'resep')->where('status', 'terbit')->count());
         $this->getJson('/api/materi')->assertJsonCount(18, 'materi');
     }
+
+    public function test_aktivitas_tambahan_bisa_diimpor_dan_diterbitkan(): void
+    {
+        $this->artisan('materi:impor', ['berkas' => database_path('materi/aktivitas-tambahan-1.json')])->assertSuccessful();
+        $this->assertSame(80, Materi::where('status', 'draf')->count());
+
+        $this->artisan('materi:terbitkan-tanpa-tinjauan')->assertSuccessful();
+        $this->assertSame(0, Materi::where('status', 'terbit')->count());
+
+        $this->artisan('materi:terbitkan-tanpa-tinjauan', ['--aktivitas' => true])->assertSuccessful();
+        $this->assertCount(80, $this->getJson('/api/materi')->assertOk()->json('materi'));
+    }
 }

@@ -1,0 +1,2762 @@
+{
+ "format": "growthtour-materi",
+ "versi": 1,
+ "materi": [
+  {
+   "kunci": "aktivitas-0-tengkurap-di-alas",
+   "jenis": "aktivitas",
+   "judul": "Tengkurap di alas",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Melatih mengangkat kepala.",
+    "menit": "1–3 menit, beberapa kali",
+    "bahan": [
+     "Alas rata di lantai"
+    ],
+    "langkah": [
+     "Tengkurapkan bayi di alas saat ia terjaga.",
+     "Berbaringlah berhadapan dengannya.",
+     "Panggil supaya ia mengangkat kepala.",
+     "Berhenti saat ia lelah."
+    ],
+    "ucapan": "Angkat kepalanya. Hebat!",
+    "aman": "Hanya saat bayi terjaga dan terus diawasi. Jangan di kasur empuk atau dengan bantal.",
+    "mudah": "Satu menit saja.",
+    "sulit": "Gerakkan wajah Anda ke sisi lain.",
+    "gambar": "kura"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 42",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    },
+    {
+     "nama": "Daftar perkembangan CDC, 2 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/2-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-balas-senyumku",
+   "jenis": "aktivitas",
+   "judul": "Balas senyumku",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Bayi belajar tersenyum balik.",
+    "menit": "2 menit",
+    "bahan": [],
+    "langkah": [
+     "Tatap bayi saat ia tenang.",
+     "Senyum lebar dan pelan.",
+     "Tunggu beberapa detik.",
+     "Sambut kalau ia tersenyum."
+    ],
+    "ucapan": "Mana senyumnya?",
+    "aman": "Berhenti kalau ia berpaling atau mengantuk.",
+    "mudah": "Senyum saja tanpa bicara.",
+    "sulit": "Tambahkan suara lembut.",
+    "gambar": "kepala"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 42",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-pijat-tangan-dan-kaki",
+   "jenis": "aktivitas",
+   "judul": "Pijat tangan dan kaki",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Sentuhan yang menenangkan.",
+    "menit": "3–5 menit",
+    "bahan": [],
+    "langkah": [
+     "Hangatkan tangan Anda.",
+     "Usap lengan dan kakinya pelan.",
+     "Sebut bagian yang disentuh."
+    ],
+    "ucapan": "Ini tangan kecilmu.",
+    "aman": "Usap lembut, jangan ditekan. Hentikan kalau ia menangis.",
+    "mudah": "Usap satu tangan.",
+    "sulit": "Lanjutkan ke kaki dan telapak.",
+    "gambar": "hati"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/2-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-genggam-jariku",
+   "jenis": "aktivitas",
+   "judul": "Genggam jariku",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Mengenal rasa menggenggam.",
+    "menit": "1–2 menit",
+    "bahan": [],
+    "langkah": [
+     "Sentuh telapak tangannya dengan jari Anda.",
+     "Biarkan ia menggenggam.",
+     "Goyangkan pelan sambil menyapa."
+    ],
+    "ucapan": "Kuat sekali genggamannya.",
+    "aman": "Jangan menarik badannya lewat genggaman.",
+    "mudah": "Buka jarinya pelan dulu.",
+    "sulit": "Ganti tangan satunya.",
+    "gambar": "hati"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/2-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-cerita-sambil-digendong",
+   "jenis": "aktivitas",
+   "judul": "Cerita sambil digendong",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Mendengar suara dan irama bicara.",
+    "menit": "3–5 menit",
+    "bahan": [],
+    "langkah": [
+     "Gendong bayi dengan kepala tersangga.",
+     "Ceritakan apa yang sedang Anda lihat.",
+     "Beri jeda supaya ia bisa bersuara."
+    ],
+    "ucapan": "Itu jendela. Ada cahaya.",
+    "aman": "Sangga kepala dan leher.",
+    "mudah": "Bicara satu dua kalimat.",
+    "sulit": "Pindah ke ruangan lain.",
+    "gambar": "buku"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/2-months.html"
+    },
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 42",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-kaki-bersepeda",
+   "jenis": "aktivitas",
+   "judul": "Kaki bersepeda",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Menggerakkan kedua kaki.",
+    "menit": "1–2 menit",
+    "bahan": [],
+    "langkah": [
+     "Baringkan bayi telentang.",
+     "Pegang kedua kakinya pelan.",
+     "Gerakkan bergantian seperti mengayuh."
+    ],
+    "ucapan": "Kayuh, kayuh, pelan-pelan.",
+    "aman": "Gerakkan lembut dan jangan dipaksa. Lakukan jauh dari waktu menyusu.",
+    "mudah": "Satu kaki dulu.",
+    "sulit": "Ikuti irama lagu.",
+    "gambar": "kaus"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/2-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-bisik-dan-nyanyi",
+   "jenis": "aktivitas",
+   "judul": "Bisik dan nyanyi",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Mengenal suara pelan dan lembut.",
+    "menit": "2 menit",
+    "bahan": [],
+    "langkah": [
+     "Bisikkan namanya dari dekat.",
+     "Nyanyikan satu lagu pendek.",
+     "Lihat reaksinya."
+    ],
+    "ucapan": "Ssst, dengar ini.",
+    "aman": "Jangan bersuara keras di dekat telinganya.",
+    "mudah": "Bernyanyi saja.",
+    "sulit": "Ganti nada tinggi dan rendah.",
+    "gambar": "nada"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 42",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-0-tangan-di-wajahku",
+   "jenis": "aktivitas",
+   "judul": "Tangan di wajahku",
+   "usia_min": 0,
+   "usia_maks": 3,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Mengenal wajah lewat sentuhan.",
+    "menit": "1–2 menit",
+    "bahan": [],
+    "langkah": [
+     "Dekatkan tangannya ke pipi Anda.",
+     "Biarkan ia merasakan.",
+     "Sebut bagian wajah yang disentuh."
+    ],
+    "ucapan": "Ini pipi Ayah.",
+    "aman": "Cuci tangan dulu.",
+    "mudah": "Pipi saja.",
+    "sulit": "Lanjutkan ke hidung dan rambut.",
+    "gambar": "kepala"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 42",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-tumpuan-lengan",
+   "jenis": "aktivitas",
+   "judul": "Tumpuan lengan",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Menguatkan lengan dan dada.",
+    "menit": "3–5 menit",
+    "bahan": [
+     "Alas lantai",
+     "Kain cerah"
+    ],
+    "langkah": [
+     "Tengkurapkan bayi di alas.",
+     "Letakkan kain di depannya.",
+     "Biarkan ia bertumpu pada lengan bawah."
+    ],
+    "ucapan": "Lihat, ada apa di depan?",
+    "aman": "Terus diawasi dan hanya saat terjaga.",
+    "mudah": "Sangga dadanya sebentar.",
+    "sulit": "Geser kain ke samping.",
+    "gambar": "kura"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 4 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/4-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-kerincing-buatan",
+   "jenis": "aktivitas",
+   "judul": "Kerincing buatan",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Menggenggam dan mendengar.",
+    "menit": "3 menit",
+    "bahan": [
+     "Botol plastik kecil tertutup rapat berisi beras"
+    ],
+    "langkah": [
+     "Goyangkan botol sekali.",
+     "Dekatkan ke tangannya.",
+     "Bantu ia menggenggam."
+    ],
+    "ucapan": "Krincing, krincing!",
+    "aman": "Tutup direkatkan rapat. Orang dewasa ikut memegang, lalu simpan setelah selesai.",
+    "mudah": "Anda saja yang menggoyang.",
+    "sulit": "Pindahkan ke tangan satunya.",
+    "gambar": "nada"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 43",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-pesawat-di-lutut",
+   "jenis": "aktivitas",
+   "judul": "Pesawat di lutut",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Mengangkat kepala dan badan.",
+    "menit": "1–2 menit",
+    "bahan": [],
+    "langkah": [
+     "Duduk di lantai, tekuk kaki.",
+     "Baringkan bayi tengkurap di tulang kering Anda.",
+     "Pegang badannya dengan dua tangan.",
+     "Ayun sangat pelan."
+    ],
+    "ucapan": "Pesawatnya terbang.",
+    "aman": "Pegang erat dengan dua tangan. Jangan diayun cepat atau diguncang.",
+    "mudah": "Diam tanpa ayunan.",
+    "sulit": "Condongkan sedikit ke samping.",
+    "gambar": "pesawat"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 43",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-balas-ocehan",
+   "jenis": "aktivitas",
+   "judul": "Balas ocehan",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Bergantian bersuara.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Tunggu ia mengoceh.",
+     "Tirukan bunyinya.",
+     "Tambahkan satu bunyi baru.",
+     "Tunggu lagi."
+    ],
+    "ucapan": "Ba-ba? Bu-bu!",
+    "aman": "Berhenti kalau ia bosan.",
+    "mudah": "Satu bunyi saja.",
+    "sulit": "Ubah nada suara.",
+    "gambar": "nada"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 6 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/6-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-kaki-ketemu-tangan",
+   "jenis": "aktivitas",
+   "judul": "Kaki ketemu tangan",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Mengenal badan sendiri.",
+    "menit": "2 menit",
+    "bahan": [
+     "Kaus kaki berwarna"
+    ],
+    "langkah": [
+     "Baringkan bayi telentang.",
+     "Pasang kaus kaki berwarna di satu kaki.",
+     "Bantu tangannya menyentuh kaki."
+    ],
+    "ucapan": "Kakinya ketemu!",
+    "aman": "Jangan pakai kaus kaki dengan hiasan yang bisa lepas.",
+    "mudah": "Gerakkan kakinya mendekat.",
+    "sulit": "Pindahkan ke kaki lain.",
+    "gambar": "kaus"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 43",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-senter-di-dinding",
+   "jenis": "aktivitas",
+   "judul": "Senter di dinding",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Mata mengikuti cahaya yang bergerak.",
+    "menit": "2 menit",
+    "bahan": [
+     "Senter"
+    ],
+    "langkah": [
+     "Redupkan lampu kamar.",
+     "Arahkan cahaya ke dinding.",
+     "Gerakkan pelan."
+    ],
+    "ucapan": "Cahayanya jalan ke mana?",
+    "aman": "Jangan menyorot mata bayi. Simpan senter dan baterainya jauh dari jangkauan.",
+    "mudah": "Gerakkan sangat pelan.",
+    "sulit": "Berhenti di beberapa titik.",
+    "gambar": "senter"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 4 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/4-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-jalan-jalan-di-rumah",
+   "jenis": "aktivitas",
+   "judul": "Jalan-jalan di rumah",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Mendengar nama benda di sekitar.",
+    "menit": "5 menit",
+    "bahan": [],
+    "langkah": [
+     "Gendong bayi menghadap ke depan.",
+     "Berhenti di satu benda.",
+     "Sebut namanya dua kali."
+    ],
+    "ucapan": "Ini pintu. Pintu.",
+    "aman": "Jauh dari kompor, kabel, dan tangga.",
+    "mudah": "Dua benda saja.",
+    "sulit": "Biarkan ia menyentuh yang aman.",
+    "gambar": "rumah"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 6 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/6-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-3-goyang-lagu-di-pangkuan",
+   "jenis": "aktivitas",
+   "judul": "Goyang lagu di pangkuan",
+   "usia_min": 3,
+   "usia_maks": 6,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Menikmati irama bersama.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Dudukkan bayi bersandar di badan Anda.",
+     "Nyanyikan lagu yang sama.",
+     "Bergoyang pelan mengikuti irama.",
+     "Berhenti, lalu tunggu ia meminta lagi."
+    ],
+    "ucapan": "Lagi? Ayo, lagi!",
+    "aman": "Sangga badan dan lehernya. Jangan diguncang.",
+    "mudah": "Tepuk pelan saja.",
+    "sulit": "Ganti cepat dan lambat.",
+    "gambar": "hati"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 6 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/6-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-duduk-dan-raih",
+   "jenis": "aktivitas",
+   "judul": "Duduk dan raih",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Keseimbangan saat duduk.",
+    "menit": "3–5 menit",
+    "bahan": [
+     "Alas lantai",
+     "2 mainan besar"
+    ],
+    "langkah": [
+     "Dudukkan bayi di alas.",
+     "Taruh mainan di samping kanan.",
+     "Tunggu ia meraih, lalu pindah ke kiri."
+    ],
+    "ucapan": "Ambil yang ini, yuk.",
+    "aman": "Duduk tepat di belakangnya, siap menahan.",
+    "mudah": "Taruh mainan di depannya.",
+    "sulit": "Jauhkan sedikit.",
+    "gambar": "balok"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-benda-jatuh",
+   "jenis": "aktivitas",
+   "judul": "Benda jatuh",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Berpikir"
+    ],
+    "tujuan": "Mencari benda yang jatuh.",
+    "menit": "3 menit",
+    "bahan": [
+     "Bola kain"
+    ],
+    "langkah": [
+     "Tunjukkan bola di atas meja.",
+     "Jatuhkan di sampingnya.",
+     "Tunggu ia melihat ke bawah.",
+     "Ambil lagi bersama."
+    ],
+    "ucapan": "Jatuh! Di mana bolanya?",
+    "aman": "Pakai benda lunak yang tidak muat di mulut.",
+    "mudah": "Jatuhkan di dekatnya.",
+    "sulit": "Jatuhkan dari sisi lain.",
+    "gambar": "bola"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-ma-ma-ba-ba",
+   "jenis": "aktivitas",
+   "judul": "Ma-ma, ba-ba",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Mengulang suku kata.",
+    "menit": "2–3 menit",
+    "bahan": [],
+    "langkah": [
+     "Tatap wajahnya.",
+     "Ucapkan ma-ma pelan.",
+     "Tunggu ia mencoba.",
+     "Sambut apa pun bunyinya."
+    ],
+    "ucapan": "Ma-ma. Ba-ba.",
+    "aman": "Jangan memaksa ia meniru.",
+    "mudah": "Satu bunyi saja.",
+    "sulit": "Tambah da-da.",
+    "gambar": "kepala"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-terowongan-kaki",
+   "jenis": "aktivitas",
+   "judul": "Terowongan kaki",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Mendorong merangkak.",
+    "menit": "5 menit",
+    "bahan": [
+     "Alas lantai"
+    ],
+    "langkah": [
+     "Duduk dengan lutut ditekuk seperti terowongan.",
+     "Taruh bola di sisi lain.",
+     "Ajak ia lewat di bawahnya."
+    ],
+    "ucapan": "Masuk terowongan!",
+    "aman": "Lantai bersih dari benda kecil.",
+    "mudah": "Buka kaki lebih lebar.",
+    "sulit": "Buat terowongan dari dua orang.",
+    "gambar": "kura"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-cilukba-di-balik-pintu",
+   "jenis": "aktivitas",
+   "judul": "Cilukba di balik pintu",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Menunggu orang muncul lagi.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Sembunyi sebentar di balik pintu.",
+     "Panggil namanya.",
+     "Muncul sambil tersenyum."
+    ],
+    "ucapan": "Cilukba! Ibu di sini.",
+    "aman": "Ada orang dewasa lain di sampingnya. Hati-hati jarinya terjepit pintu.",
+    "mudah": "Tutup wajah dengan tangan.",
+    "sulit": "Muncul dari sisi berbeda.",
+    "gambar": "rumah"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-tepuk-air",
+   "jenis": "aktivitas",
+   "judul": "Tepuk air",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Merasakan air dan percikannya.",
+    "menit": "5 menit",
+    "bahan": [
+     "Baskom dangkal",
+     "Sedikit air hangat"
+    ],
+    "langkah": [
+     "Pangku bayi di dekat baskom.",
+     "Tepuk air dengan tangan Anda.",
+     "Biarkan ia meniru.",
+     "Buang airnya segera."
+    ],
+    "ucapan": "Plak, plak! Basah!",
+    "aman": "Jangan lepaskan pegangan sedetik pun. Air sangat sedikit, lalu langsung dikosongkan.",
+    "mudah": "Celupkan jarinya saja.",
+    "sulit": "Apungkan bola besar.",
+    "gambar": "awan"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 9 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/9-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-remas-kain-dan-kertas-roti",
+   "jenis": "aktivitas",
+   "judul": "Remas kain dan kertas roti",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Mengenal bunyi dan rasa benda.",
+    "menit": "3 menit",
+    "bahan": [
+     "Kain",
+     "Kertas roti lebar"
+    ],
+    "langkah": [
+     "Remas kertas supaya berbunyi.",
+     "Beri kain, lalu kertas.",
+     "Dengarkan bersama."
+    ],
+    "ucapan": "Kresek, kresek.",
+    "aman": "Kertas jangan sampai masuk mulut. Jangan pakai plastik.",
+    "mudah": "Kain saja.",
+    "sulit": "Sembunyikan mainan di bawah kain.",
+    "gambar": "kain"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-6-makan-potongan-lunak-sendiri",
+   "jenis": "aktivitas",
+   "judul": "Makan potongan lunak sendiri",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "latih": [
+     "Kemandirian"
+    ],
+    "tujuan": "Belajar makan dengan tangan.",
+    "menit": "Saat makan",
+    "bahan": [
+     "Makanan lunak yang mudah lumer"
+    ],
+    "langkah": [
+     "Dudukkan bayi tegak.",
+     "Taruh satu potong di depannya.",
+     "Biarkan ia mengambil dan makan."
+    ],
+    "ucapan": "Ambil sendiri, ya.",
+    "aman": "Duduk tegak dan terus diawasi. Pilih makanan yang lunak dan mudah lumer.",
+    "mudah": "Taruh di tangannya.",
+    "sulit": "Taruh dua potong.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 44",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-berdiri-di-sofa",
+   "jenis": "aktivitas",
+   "judul": "Berdiri di sofa",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Menarik badan untuk berdiri.",
+    "menit": "3–5 menit",
+    "bahan": [
+     "Sofa berat",
+     "Mainan"
+    ],
+    "langkah": [
+     "Taruh mainan di atas sofa.",
+     "Biarkan ia menarik badannya.",
+     "Jaga dari belakang."
+    ],
+    "ucapan": "Ayo, naik! Berdiri.",
+    "aman": "Perabot tidak boleh goyah. Tetap di belakangnya.",
+    "mudah": "Bantu di pinggulnya.",
+    "sulit": "Geser mainan ke samping.",
+    "gambar": "bintang"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 45",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-jalan-digandeng",
+   "jenis": "aktivitas",
+   "judul": "Jalan digandeng",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Melangkah dengan bantuan.",
+    "menit": "3–5 menit",
+    "bahan": [],
+    "langkah": [
+     "Pegang kedua tangannya setinggi dadanya.",
+     "Biarkan ia memimpin langkah.",
+     "Berhenti saat ia lelah."
+    ],
+    "ucapan": "Satu, dua, langkah!",
+    "aman": "Jangan menarik tangannya ke atas. Lantai tidak licin.",
+    "mudah": "Dua langkah saja.",
+    "sulit": "Pegang satu tangan.",
+    "gambar": "kaus"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 45",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-dengar-bisikan",
+   "jenis": "aktivitas",
+   "judul": "Dengar bisikan",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Menanggapi suara pelan.",
+    "menit": "1–2 menit",
+    "bahan": [],
+    "langkah": [
+     "Duduk di sampingnya.",
+     "Bisikkan namanya.",
+     "Senyum saat ia menoleh."
+    ],
+    "ucapan": "Psst, sini.",
+    "aman": "Ini permainan, bukan tes pendengaran.",
+    "mudah": "Bicara pelan, bukan berbisik.",
+    "sulit": "Berbisik dari sisi lain.",
+    "gambar": "kepala"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 45",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-mana-nenek",
+   "jenis": "aktivitas",
+   "judul": "Mana Nenek?",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Mengenal anggota keluarga.",
+    "menit": "3 menit",
+    "bahan": [
+     "Foto dalam album, atau orangnya"
+    ],
+    "langkah": [
+     "Duduk bersama keluarga.",
+     "Tanya di mana Nenek.",
+     "Tunggu ia melihat atau menunjuk."
+    ],
+    "ucapan": "Nenek mana? Itu Nenek!",
+    "aman": "Jangan pakai foto lepas.",
+    "mudah": "Tanya satu orang saja.",
+    "sulit": "Tanya tiga orang.",
+    "gambar": "hati"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 45",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-tepuk-tangan-lagu",
+   "jenis": "aktivitas",
+   "judul": "Tepuk tangan lagu",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Meniru gerakan sederhana.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Nyanyikan lagu bertepuk tangan.",
+     "Tepuk pelan.",
+     "Bantu tangannya sekali, lalu tunggu."
+    ],
+    "ucapan": "Prok, prok, prok!",
+    "aman": "Bantu dengan lembut.",
+    "mudah": "Anda saja yang menepuk.",
+    "sulit": "Tambah lambaian.",
+    "gambar": "nada"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 1 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/1-year.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-cari-di-bawah-gelas",
+   "jenis": "aktivitas",
+   "judul": "Cari di bawah gelas",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Berpikir"
+    ],
+    "tujuan": "Menemukan benda tersembunyi.",
+    "menit": "3–5 menit",
+    "bahan": [
+     "Gelas plastik besar",
+     "Bola kain"
+    ],
+    "langkah": [
+     "Tunjukkan bola.",
+     "Tutup dengan gelas.",
+     "Tanya di mana bolanya.",
+     "Biarkan ia mengangkat gelas."
+    ],
+    "ucapan": "Bolanya hilang! Cari, yuk.",
+    "aman": "Bola harus lebih besar dari mulut.",
+    "mudah": "Tutup setengah saja.",
+    "sulit": "Pakai dua gelas.",
+    "gambar": "gelas"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 1 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/1-year.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-jumput-makanan-lunak",
+   "jenis": "aktivitas",
+   "judul": "Jumput makanan lunak",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Melatih ibu jari dan telunjuk.",
+    "menit": "Saat makan",
+    "bahan": [
+     "Potongan kecil makanan yang sangat lunak"
+    ],
+    "langkah": [
+     "Dudukkan anak tegak.",
+     "Taruh beberapa potong kecil di piring.",
+     "Biarkan ia mengambil satu per satu."
+    ],
+    "ucapan": "Ambil yang kecil. Pintar!",
+    "aman": "Makanan harus hancur saat ditekan jari. Terus diawasi.",
+    "mudah": "Potongan memanjang yang lunak.",
+    "sulit": "Taruh di mangkuk.",
+    "gambar": "pisang"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 1 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/1-year.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-9-dorong-kardus",
+   "jenis": "aktivitas",
+   "judul": "Dorong kardus",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Berjalan sambil mendorong.",
+    "menit": "5 menit",
+    "bahan": [
+     "Kardus berisi sedikit buku supaya stabil"
+    ],
+    "langkah": [
+     "Taruh kardus di depannya.",
+     "Letakkan tangannya di tepi.",
+     "Jalan pelan bersama."
+    ],
+    "ucapan": "Dorong! Mobilnya jalan.",
+    "aman": "Lantai rata dan jauh dari tangga. Tetap di sampingnya.",
+    "mudah": "Anda ikut menahan.",
+    "sulit": "Belok ke arah lain.",
+    "gambar": "mobil"
+   },
+   "sumber": [
+    {
+     "nama": "SDIDTK, Permenkes 66/2014, hlm. 139",
+     "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/law/idn-ch-14-03-law-2014-ind-moh-regulation-66-2014---monitoring-of-growth--development--and-disorder-of-child-growth.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-ambil-lalu-berdiri",
+   "jenis": "aktivitas",
+   "judul": "Ambil lalu berdiri",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Membungkuk dan berdiri lagi.",
+    "menit": "5 menit",
+    "bahan": [
+     "3 bola kain",
+     "Keranjang"
+    ],
+    "langkah": [
+     "Sebar bola di lantai.",
+     "Minta ia mengambil satu.",
+     "Masukkan ke keranjang."
+    ],
+    "ucapan": "Ambil satu lagi!",
+    "aman": "Kosongkan lantai dari benda licin.",
+    "mudah": "Satu bola.",
+    "sulit": "Jauhkan keranjangnya.",
+    "gambar": "bola"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 46",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-jalan-mundur",
+   "jenis": "aktivitas",
+   "judul": "Jalan mundur",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Keseimbangan ke belakang.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Berdiri berhadapan dan pegang tangannya.",
+     "Melangkah mundur pelan.",
+     "Hitung langkahnya."
+    ],
+    "ucapan": "Mundur, mundur, tiin!",
+    "aman": "Pastikan tidak ada barang di belakangnya.",
+    "mudah": "Dua langkah.",
+    "sulit": "Lepas satu tangan.",
+    "gambar": "mobil"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 46",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-menara-dua",
+   "jenis": "aktivitas",
+   "judul": "Menara dua",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Menumpuk benda.",
+    "menit": "5 menit",
+    "bahan": [
+     "Balok besar"
+    ],
+    "langkah": [
+     "Taruh satu balok.",
+     "Beri ia balok kedua.",
+     "Tunggu ia menumpuk.",
+     "Robohkan bersama."
+    ],
+    "ucapan": "Taruh di atas. Bruk!",
+    "aman": "Balok tidak boleh muat di mulut.",
+    "mudah": "Pegang balok bawah.",
+    "sulit": "Coba tiga balok.",
+    "gambar": "balok"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 46",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-tunjuk-yang-kamu-mau",
+   "jenis": "aktivitas",
+   "judul": "Tunjuk yang kamu mau",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Meminta dengan menunjuk.",
+    "menit": "Sepanjang hari",
+    "bahan": [
+     "Dua benda yang ia suka"
+    ],
+    "langkah": [
+     "Angkat dua benda.",
+     "Tanya mau yang mana.",
+     "Tunggu ia menunjuk.",
+     "Sebut nama benda itu."
+    ],
+    "ucapan": "Mau bola atau buku?",
+    "aman": "Pilih benda yang aman.",
+    "mudah": "Dekatkan satu per satu.",
+    "sulit": "Tunggu ia mencoba menyebutnya.",
+    "gambar": "bola"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 46",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-panggil-papa-mama",
+   "jenis": "aktivitas",
+   "judul": "Panggil Papa, Mama",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Memanggil orang yang tepat.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Papa atau Mama bersembunyi sebentar.",
+     "Tanya siapa yang hilang.",
+     "Panggil bersama."
+    ],
+    "ucapan": "Papa! Papa di mana?",
+    "aman": "Sembunyi di tempat yang dekat.",
+    "mudah": "Panggil saat orangnya terlihat.",
+    "sulit": "Panggil dari ruangan lain.",
+    "gambar": "kepala"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 46",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-lap-meja",
+   "jenis": "aktivitas",
+   "judul": "Lap meja",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Kemandirian"
+    ],
+    "tujuan": "Ikut membersihkan.",
+    "menit": "3–5 menit",
+    "bahan": [
+     "Kain lembap"
+    ],
+    "langkah": [
+     "Tunjukkan cara mengelap.",
+     "Beri kain kecil.",
+     "Ucapkan terima kasih."
+    ],
+    "ucapan": "Bersih! Terima kasih.",
+    "aman": "Tanpa cairan pembersih.",
+    "mudah": "Pegang kain bersama.",
+    "sulit": "Lap kursi juga.",
+    "gambar": "kain"
+   },
+   "sumber": [
+    {
+     "nama": "SDIDTK, Permenkes 66/2014, hlm. 143",
+     "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/law/idn-ch-14-03-law-2014-ind-moh-regulation-66-2014---monitoring-of-growth--development--and-disorder-of-child-growth.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-masukkan-ke-lubang",
+   "jenis": "aktivitas",
+   "judul": "Masukkan ke lubang",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Berpikir"
+    ],
+    "tujuan": "Mencocokkan benda dan lubang.",
+    "menit": "5–10 menit",
+    "bahan": [
+     "Kardus berlubang besar",
+     "Bola kain"
+    ],
+    "langkah": [
+     "Buat lubang besar di kardus.",
+     "Masukkan bola sekali.",
+     "Biarkan ia mencoba.",
+     "Buka kardus dan ambil lagi."
+    ],
+    "ucapan": "Masuk! Ke mana bolanya?",
+    "aman": "Tepi kardus tidak tajam. Bola lebih besar dari mulut.",
+    "mudah": "Lubang lebih besar.",
+    "sulit": "Dua lubang berbeda.",
+    "gambar": "kardus"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 18 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/18-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-12-menari-berhenti",
+   "jenis": "aktivitas",
+   "judul": "Menari berhenti",
+   "usia_min": 12,
+   "usia_maks": 18,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Bergerak mengikuti musik.",
+    "menit": "5 menit",
+    "bahan": [
+     "Musik"
+    ],
+    "langkah": [
+     "Putar lagu.",
+     "Bergerak bersama.",
+     "Hentikan musik dan diam.",
+     "Ulangi."
+    ],
+    "ucapan": "Stop! Jadi patung.",
+    "aman": "Ruangan lapang dan lantai tidak licin.",
+    "mudah": "Digendong sambil bergoyang.",
+    "sulit": "Tambah gerakan tepuk.",
+    "gambar": "nada"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 18 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/18-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-kejar-gelembung",
+   "jenis": "aktivitas",
+   "judul": "Kejar gelembung",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Berlari dan menjangkau.",
+    "menit": "5–10 menit",
+    "bahan": [
+     "Cairan gelembung sabun"
+    ],
+    "langkah": [
+     "Orang dewasa meniup gelembung.",
+     "Ajak anak mengejar.",
+     "Hitung yang pecah."
+    ],
+    "ucapan": "Pecah! Satu lagi.",
+    "aman": "Cairan dipegang orang dewasa. Lap lantai yang licin.",
+    "mudah": "Tiup satu per satu.",
+    "sulit": "Tangkap dengan satu tangan.",
+    "gambar": "awan"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/2-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-makan-dengan-sendok",
+   "jenis": "aktivitas",
+   "judul": "Makan dengan sendok",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Kemandirian"
+    ],
+    "tujuan": "Belajar menyuap sendiri.",
+    "menit": "Saat makan",
+    "bahan": [
+     "Sendok anak",
+     "Makanan kental"
+    ],
+    "langkah": [
+     "Isi mangkuk sedikit.",
+     "Contohkan sekali.",
+     "Biarkan ia mencoba walau berantakan."
+    ],
+    "ucapan": "Masuk mulut. Hap!",
+    "aman": "Duduk tegak dan diawasi.",
+    "mudah": "Isi sendoknya dulu.",
+    "sulit": "Coba makanan yang lebih encer.",
+    "gambar": "sendok"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/2-years.html"
+    },
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 47",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-meniru-masak",
+   "jenis": "aktivitas",
+   "judul": "Meniru masak",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Sosial"
+    ],
+    "tujuan": "Bermain meniru pekerjaan rumah.",
+    "menit": "10 menit",
+    "bahan": [
+     "Mangkuk",
+     "Sendok kayu"
+    ],
+    "langkah": [
+     "Duduk bersama di lantai.",
+     "Aduk mangkuk kosong.",
+     "Tawarkan mencicipi."
+    ],
+    "ucapan": "Hmm, enak! Ibu mau.",
+    "aman": "Jauh dari kompor yang menyala.",
+    "mudah": "Aduk bergantian.",
+    "sulit": "Masak untuk boneka.",
+    "gambar": "drum"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 47",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-tunjuk-mata-tunjuk-kaki",
+   "jenis": "aktivitas",
+   "judul": "Tunjuk mata, tunjuk kaki",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Mengenal bagian tubuh.",
+    "menit": "3–5 menit",
+    "bahan": [],
+    "langkah": [
+     "Sebut satu bagian tubuh.",
+     "Tunjuk bersama.",
+     "Percepat pelan-pelan."
+    ],
+    "ucapan": "Mana lutut? Ini dia!",
+    "aman": "Sentuh dengan lembut.",
+    "mudah": "Dua bagian.",
+    "sulit": "Tunjuk pada boneka.",
+    "gambar": "sapa"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/2-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-berdiri-seperti-bangau",
+   "jenis": "aktivitas",
+   "judul": "Berdiri seperti bangau",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Gerak kasar"
+    ],
+    "tujuan": "Melatih keseimbangan berdiri.",
+    "menit": "3 menit",
+    "bahan": [],
+    "langkah": [
+     "Berdiri berhadapan.",
+     "Pegang tangannya.",
+     "Angkat satu kaki sebentar."
+    ],
+    "ucapan": "Diam seperti bangau.",
+    "aman": "Pegang tangannya terus.",
+    "mudah": "Berdiri dua kaki sambil diam.",
+    "sulit": "Hitung sampai tiga.",
+    "gambar": "bintang"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 47",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-taruh-di-mana",
+   "jenis": "aktivitas",
+   "judul": "Taruh di mana?",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Bahasa"
+    ],
+    "tujuan": "Memahami letak benda.",
+    "menit": "5 menit",
+    "bahan": [
+     "Boneka",
+     "Kotak"
+    ],
+    "langkah": [
+     "Taruh boneka di dalam kotak.",
+     "Pindahkan ke atas.",
+     "Minta anak yang memindahkan."
+    ],
+    "ucapan": "Bonekanya di dalam.",
+    "aman": "Pakai kotak ringan.",
+    "mudah": "Dua letak saja.",
+    "sulit": "Tambah di belakang.",
+    "gambar": "kardus"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 2 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/2-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-tempel-daun",
+   "jenis": "aktivitas",
+   "judul": "Tempel daun",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Gerak halus"
+    ],
+    "tujuan": "Menjumput dan menempel.",
+    "menit": "10 menit",
+    "bahan": [
+     "Daun kering lebar",
+     "Selotip kertas"
+    ],
+    "langkah": [
+     "Tempel selotip terbalik di meja.",
+     "Beri daun satu per satu.",
+     "Biarkan ia menempelkan."
+    ],
+    "ucapan": "Tempel di sini. Lengket!",
+    "aman": "Pilih daun lebar yang tidak beracun. Cuci tangan setelahnya.",
+    "mudah": "Dua daun.",
+    "sulit": "Susun besar dan kecil.",
+    "gambar": "tanaman"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 47",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-18-buka-baju-sendiri",
+   "jenis": "aktivitas",
+   "judul": "Buka baju sendiri",
+   "usia_min": 18,
+   "usia_maks": 24,
+   "isi": {
+    "latih": [
+     "Kemandirian"
+    ],
+    "tujuan": "Membantu saat berganti baju.",
+    "menit": "Saat mandi",
+    "bahan": [],
+    "langkah": [
+     "Longgarkan satu lengan baju.",
+     "Minta ia menariknya.",
+     "Selesaikan bersama."
+    ],
+    "ucapan": "Tarik! Tangannya keluar.",
+    "aman": "Jangan menarik lehernya.",
+    "mudah": "Melepas kaus kaki.",
+    "sulit": "Melepas celana.",
+    "gambar": "kaus"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 47",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-bola-ke-kakimu",
+   "jenis": "aktivitas",
+   "judul": "Bola ke kakimu",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Menendang dengan sengaja.",
+    "menit": "10 menit",
+    "bahan": [
+     "Bola"
+    ],
+    "langkah": [
+     "Berdiri berhadapan.",
+     "Gulingkan bola ke kakinya.",
+     "Minta ia menendang balik."
+    ],
+    "ucapan": "Tendang ke Ayah!",
+    "aman": "Main jauh dari jalan.",
+    "mudah": "Bola diam dulu.",
+    "sulit": "Tendang di antara dua botol.",
+    "gambar": "bola"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 49",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-naik-tangga-bergandengan",
+   "jenis": "aktivitas",
+   "judul": "Naik tangga bergandengan",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Naik tangga dengan aman.",
+    "menit": "3–5 menit",
+    "bahan": [
+     "Tangga pendek"
+    ],
+    "langkah": [
+     "Pegang tangannya.",
+     "Naik satu per satu.",
+     "Hitung anak tangga."
+    ],
+    "ucapan": "Satu, dua, sampai!",
+    "aman": "Selalu digandeng, dan Anda berada di sisi bawah.",
+    "mudah": "Dua anak tangga.",
+    "sulit": "Pegang pegangan tangga.",
+    "gambar": "rumah"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 49",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-cap-jari",
+   "jenis": "aktivitas",
+   "judul": "Cap jari",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Sikap belajar",
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Berkreasi dengan warna.",
+    "menit": "10–15 menit",
+    "bahan": [
+     "Pewarna makanan",
+     "Kertas",
+     "Kain lap"
+    ],
+    "langkah": [
+     "Teteskan warna di piring.",
+     "Celupkan jari.",
+     "Cap di kertas.",
+     "Ceritakan gambarnya."
+    ],
+    "ucapan": "Ini jadi apa, ya?",
+    "aman": "Pakai pewarna makanan. Cuci tangan setelahnya.",
+    "mudah": "Satu warna.",
+    "sulit": "Ubah cap jadi binatang.",
+    "gambar": "krayon"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 49",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-suara-binatang",
+   "jenis": "aktivitas",
+   "judul": "Suara binatang",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Menambah kata dan bunyi.",
+    "menit": "5 menit",
+    "bahan": [
+     "Buku atau gambar binatang"
+    ],
+    "langkah": [
+     "Tunjuk satu gambar.",
+     "Tirukan suaranya.",
+     "Tanya binatang apa."
+    ],
+    "ucapan": "Meong! Itu siapa?",
+    "aman": "Anak boleh memilih gambar.",
+    "mudah": "Dua binatang.",
+    "sulit": "Anda bersuara, ia menebak.",
+    "gambar": "ikan"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 30 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/30-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-menyusun-wadah",
+   "jenis": "aktivitas",
+   "judul": "Menyusun wadah",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Kognitif"
+    ],
+    "tujuan": "Membandingkan besar dan kecil.",
+    "menit": "5–10 menit",
+    "bahan": [
+     "3–4 wadah plastik"
+    ],
+    "langkah": [
+     "Susun dari besar ke kecil.",
+     "Bongkar.",
+     "Biarkan anak mencoba."
+    ],
+    "ucapan": "Mana yang paling besar?",
+    "aman": "Tanpa kaca atau tepi tajam.",
+    "mudah": "Dua wadah.",
+    "sulit": "Pasangkan tutupnya.",
+    "gambar": "drum"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 30 bulan",
+     "url": "https://www.cdc.gov/act-early/milestones/30-months.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-lagu-bergerak",
+   "jenis": "aktivitas",
+   "judul": "Lagu bergerak",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Mengikuti perintah lewat lagu.",
+    "menit": "5 menit",
+    "bahan": [],
+    "langkah": [
+     "Nyanyikan lagu dengan gerakan.",
+     "Tunjukkan gerakannya.",
+     "Ulangi lebih cepat."
+    ],
+    "ucapan": "Pundak, lutut, kaki!",
+    "aman": "Ruang lapang.",
+    "mudah": "Dua gerakan.",
+    "sulit": "Anak membuat gerakan baru.",
+    "gambar": "nada"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 3 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/3-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-pakai-sandal-sendiri",
+   "jenis": "aktivitas",
+   "judul": "Pakai sandal sendiri",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Belajar mandiri.",
+    "menit": "3 menit",
+    "bahan": [
+     "Sandal"
+    ],
+    "langkah": [
+     "Taruh sandal di depannya.",
+     "Tunjukkan kiri dan kanan.",
+     "Tunggu ia mencoba."
+    ],
+    "ucapan": "Kakinya masuk ke sini.",
+    "aman": "Duduk supaya tidak jatuh.",
+    "mudah": "Bantu satu kaki.",
+    "sulit": "Kembalikan ke rak.",
+    "gambar": "kaus"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 49",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-24-sikat-gigi-berdua",
+   "jenis": "aktivitas",
+   "judul": "Sikat gigi berdua",
+   "usia_min": 24,
+   "usia_maks": 36,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Membiasakan sikat gigi.",
+    "menit": "2 menit",
+    "bahan": [
+     "Sikat gigi anak"
+    ],
+    "langkah": [
+     "Sikat gigi bersama di depan cermin.",
+     "Biarkan ia mencoba.",
+     "Anda menyelesaikan."
+    ],
+    "ucapan": "Atas, bawah, bersih!",
+    "aman": "Selalu didampingi. Jangan berlari sambil membawa sikat.",
+    "mudah": "Ia memegang, Anda menggerakkan.",
+    "sulit": "Hitung sampai sepuluh.",
+    "gambar": "sikat"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 49",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-garis-lurus-di-jalan",
+   "jenis": "aktivitas",
+   "judul": "Garis lurus di jalan",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Menggambar garis lurus.",
+    "menit": "5–10 menit",
+    "bahan": [
+     "Kertas",
+     "Krayon"
+    ],
+    "langkah": [
+     "Gambar dua rumah berjauhan.",
+     "Minta anak membuat jalan.",
+     "Jalankan jari di atasnya."
+    ],
+    "ucapan": "Antar mobil ke rumah.",
+    "aman": "Anak duduk saat memegang krayon.",
+    "mudah": "Ikuti garis putus-putus.",
+    "sulit": "Buat jalan berbelok.",
+    "gambar": "mobil"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 51",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-berburu-warna",
+   "jenis": "aktivitas",
+   "judul": "Berburu warna",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Kognitif"
+    ],
+    "tujuan": "Mengenal warna.",
+    "menit": "10 menit",
+    "bahan": [
+     "Benda di rumah"
+    ],
+    "langkah": [
+     "Sebut satu warna.",
+     "Cari tiga benda.",
+     "Kumpulkan di satu tempat."
+    ],
+    "ucapan": "Cari yang merah!",
+    "aman": "Ambil benda yang boleh dipegang.",
+    "mudah": "Dua warna.",
+    "sulit": "Kelompokkan empat warna.",
+    "gambar": "bintang"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 51",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-siapa-namamu",
+   "jenis": "aktivitas",
+   "judul": "Siapa namamu?",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Menyebut nama dan umur.",
+    "menit": "5 menit",
+    "bahan": [
+     "Boneka"
+    ],
+    "langkah": [
+     "Boneka memperkenalkan diri.",
+     "Tanya nama anak.",
+     "Tanya umurnya.",
+     "Tukar peran."
+    ],
+    "ucapan": "Halo, namaku Boni. Kamu?",
+    "aman": "Ajarkan bahwa data diri tidak diceritakan ke orang asing.",
+    "mudah": "Nama saja.",
+    "sulit": "Tambah nama Ayah dan Ibu.",
+    "gambar": "sapa"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 51",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-cuci-tangan-berlagu",
+   "jenis": "aktivitas",
+   "judul": "Cuci tangan berlagu",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Mencuci tangan sampai bersih.",
+    "menit": "2 menit",
+    "bahan": [
+     "Sabun",
+     "Air mengalir"
+    ],
+    "langkah": [
+     "Basahi tangan dan beri sabun.",
+     "Gosok sambil bernyanyi.",
+     "Bilas dan keringkan."
+    ],
+    "ucapan": "Gosok sela jarinya.",
+    "aman": "Pakai pijakan yang kokoh.",
+    "mudah": "Gosok bersama.",
+    "sulit": "Anak mengingatkan urutannya.",
+    "gambar": "awan"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 51",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-bayangan-di-dinding",
+   "jenis": "aktivitas",
+   "judul": "Bayangan di dinding",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Sikap belajar",
+     "Kognitif"
+    ],
+    "tujuan": "Mengamati cahaya dan bentuk.",
+    "menit": "10 menit",
+    "bahan": [
+     "Senter",
+     "Dinding polos"
+    ],
+    "langkah": [
+     "Redupkan ruangan.",
+     "Buat bayangan tangan.",
+     "Tanya bentuknya apa.",
+     "Anak mencoba."
+    ],
+    "ucapan": "Ini kelinci atau burung?",
+    "aman": "Jangan menyorot mata. Simpan baterai.",
+    "mudah": "Bayangan mainan.",
+    "sulit": "Buat cerita dari bayangan.",
+    "gambar": "senter"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 4 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/4-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-lompat-ke-pulau",
+   "jenis": "aktivitas",
+   "judul": "Lompat ke pulau",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Melompat dengan dua kaki.",
+    "menit": "10 menit",
+    "bahan": [
+     "Alas antiselip atau selotip"
+    ],
+    "langkah": [
+     "Buat beberapa pulau di lantai.",
+     "Lompat dari satu ke lainnya.",
+     "Hitung lompatannya."
+    ],
+    "ucapan": "Awas, laut! Lompat!",
+    "aman": "Alas tidak boleh bergeser.",
+    "mudah": "Jarak dekat.",
+    "sulit": "Ikuti urutan warna.",
+    "gambar": "ikan"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 51",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-dokter-boneka",
+   "jenis": "aktivitas",
+   "judul": "Dokter boneka",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Kematangan emosi",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Merawat dan menghibur.",
+    "menit": "10 menit",
+    "bahan": [
+     "Boneka",
+     "Kain"
+    ],
+    "langkah": [
+     "Boneka sakit.",
+     "Tanya bagian yang sakit.",
+     "Balut dengan kain.",
+     "Hibur boneka."
+    ],
+    "ucapan": "Tidak apa-apa. Aku temani.",
+    "aman": "Jangan pakai obat sungguhan.",
+    "mudah": "Hibur saja.",
+    "sulit": "Anak menjelaskan yang terjadi.",
+    "gambar": "perisai"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 4 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/4-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-36-tebak-rasa",
+   "jenis": "aktivitas",
+   "judul": "Tebak rasa",
+   "usia_min": 36,
+   "usia_maks": 48,
+   "isi": {
+    "latih": [
+     "Kognitif",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Menjelaskan rasa.",
+    "menit": "10 menit",
+    "bahan": [
+     "3 makanan yang sudah biasa dimakan"
+    ],
+    "langkah": [
+     "Cuci tangan.",
+     "Cicipi satu per satu.",
+     "Ceritakan rasanya."
+    ],
+    "ucapan": "Manis atau asam?",
+    "aman": "Pakai makanan yang sudah pernah dicoba dan aman. Potong kecil, makan sambil duduk.",
+    "mudah": "Dua rasa.",
+    "sulit": "Tebak dari baunya dulu.",
+    "gambar": "pisang"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 4 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/4-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-gambar-keluargaku",
+   "jenis": "aktivitas",
+   "judul": "Gambar keluargaku",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Menggambar orang.",
+    "menit": "10–15 menit",
+    "bahan": [
+     "Kertas",
+     "Krayon"
+    ],
+    "langkah": [
+     "Tanya siapa yang mau digambar.",
+     "Mulai dari kepala.",
+     "Tambah badan, tangan, kaki.",
+     "Ceritakan gambarnya."
+    ],
+    "ucapan": "Ini siapa? Lagi apa?",
+    "aman": "Jangan mengoreksi bentuknya.",
+    "mudah": "Kepala dan wajah.",
+    "sulit": "Tambah rumah dan halaman.",
+    "gambar": "krayon"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 52",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-lompat-satu-kaki",
+   "jenis": "aktivitas",
+   "judul": "Lompat satu kaki",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Keseimbangan.",
+    "menit": "5–10 menit",
+    "bahan": [
+     "Kapur atau selotip"
+    ],
+    "langkah": [
+     "Buat garis awal.",
+     "Lompat dengan satu kaki.",
+     "Hitung lompatannya.",
+     "Ganti kaki."
+    ],
+    "ucapan": "Berapa lompatan?",
+    "aman": "Permukaan rata dan kering.",
+    "mudah": "Pegang tangan.",
+    "sulit": "Lompat sampai garis akhir.",
+    "gambar": "bintang"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 52",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-hitung-jari-dan-benda",
+   "jenis": "aktivitas",
+   "judul": "Hitung jari dan benda",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Kognitif"
+    ],
+    "tujuan": "Menghitung satu per satu.",
+    "menit": "5 menit",
+    "bahan": [
+     "5–10 benda besar"
+    ],
+    "langkah": [
+     "Letakkan benda berjajar.",
+     "Sentuh satu sambil menghitung.",
+     "Cocokkan dengan jumlah jari."
+    ],
+    "ucapan": "Satu, dua. Ada berapa?",
+    "aman": "Jangan pakai benda kecil kalau ada adik balita.",
+    "mudah": "Sampai tiga.",
+    "sulit": "Sampai sepuluh.",
+    "gambar": "balok"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 52",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    },
+    {
+     "nama": "Daftar perkembangan CDC, 5 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/5-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-dua-kejadian",
+   "jenis": "aktivitas",
+   "judul": "Dua kejadian",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Bercerita berurutan.",
+    "menit": "5–10 menit",
+    "bahan": [],
+    "langkah": [
+     "Tanya kejadian hari ini.",
+     "Tanya apa yang terjadi setelahnya.",
+     "Ulangi ceritanya dengan runtut."
+    ],
+    "ucapan": "Lalu setelah itu apa?",
+    "aman": "Dengarkan tanpa memotong.",
+    "mudah": "Satu kejadian.",
+    "sulit": "Tambahkan perasaannya.",
+    "gambar": "buku"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 5 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/5-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-pesawat-kertas",
+   "jenis": "aktivitas",
+   "judul": "Pesawat kertas",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Sikap belajar",
+     "Kognitif"
+    ],
+    "tujuan": "Mencoba dan memperbaiki.",
+    "menit": "10–15 menit",
+    "bahan": [
+     "Kertas"
+    ],
+    "langkah": [
+     "Lipat pesawat bersama.",
+     "Terbangkan.",
+     "Ukur jaraknya dengan langkah.",
+     "Ubah lipatannya."
+    ],
+    "ucapan": "Kenapa yang ini lebih jauh?",
+    "aman": "Jangan arahkan ke wajah.",
+    "mudah": "Anda yang melipat.",
+    "sulit": "Bandingkan dua bentuk.",
+    "gambar": "pesawat"
+   },
+   "sumber": [
+    {
+     "nama": "Kepka BSKAP 046/2025",
+     "url": "https://bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-menunggu-giliran",
+   "jenis": "aktivitas",
+   "judul": "Menunggu giliran",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Kematangan emosi"
+    ],
+    "tujuan": "Belajar sabar.",
+    "menit": "10 menit",
+    "bahan": [
+     "Permainan sederhana"
+    ],
+    "langkah": [
+     "Jelaskan urutannya.",
+     "Pakai boneka sebagai penanda giliran.",
+     "Beri tahu saat giliran selesai."
+    ],
+    "ucapan": "Sekarang giliran Adik.",
+    "aman": "Pilih permainan yang singkat.",
+    "mudah": "Dua pemain.",
+    "sulit": "Tiga pemain.",
+    "gambar": "kepala"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 5 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/5-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-baju-untuk-cuaca",
+   "jenis": "aktivitas",
+   "judul": "Baju untuk cuaca",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Kognitif",
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Memilih pakaian.",
+    "menit": "5–10 menit",
+    "bahan": [
+     "Beberapa baju",
+     "Topi",
+     "Jas hujan"
+    ],
+    "langkah": [
+     "Tanya cuacanya hari ini.",
+     "Pilih baju yang cocok.",
+     "Pakai sendiri."
+    ],
+    "ucapan": "Kalau hujan pakai apa?",
+    "aman": "Jangan memakai tali di leher.",
+    "mudah": "Dua pilihan.",
+    "sulit": "Siapkan baju untuk besok.",
+    "gambar": "topi"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 52",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-48-rumah-dari-selimut",
+   "jenis": "aktivitas",
+   "judul": "Rumah dari selimut",
+   "usia_min": 48,
+   "usia_maks": 60,
+   "isi": {
+    "latih": [
+     "Sikap belajar",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Merancang dan bekerja sama.",
+    "menit": "15–20 menit",
+    "bahan": [
+     "Selimut",
+     "Kursi yang kokoh"
+    ],
+    "langkah": [
+     "Rancang bentuknya.",
+     "Pasang selimut bersama.",
+     "Tentukan aturan di dalamnya."
+    ],
+    "ucapan": "Pintunya di mana?",
+    "aman": "Kursi tidak boleh mudah jatuh. Sisakan bukaan yang lebar.",
+    "mudah": "Satu kursi.",
+    "sulit": "Buat dua ruangan.",
+    "gambar": "rumah"
+   },
+   "sumber": [
+    {
+     "nama": "Kepka BSKAP 046/2025",
+     "url": "https://bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-tangkap-bola-kecil",
+   "jenis": "aktivitas",
+   "judul": "Tangkap bola kecil",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Menangkap dengan dua tangan.",
+    "menit": "10 menit",
+    "bahan": [
+     "Bola kecil yang lunak"
+    ],
+    "langkah": [
+     "Berdiri dekat.",
+     "Lempar pelan.",
+     "Mundur selangkah setiap berhasil."
+    ],
+    "ucapan": "Siap? Tangkap!",
+    "aman": "Main di tempat lapang.",
+    "mudah": "Bola lebih besar.",
+    "sulit": "Tepuk sekali sebelum menangkap.",
+    "gambar": "bola"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 53",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-peta-harta",
+   "jenis": "aktivitas",
+   "judul": "Peta harta",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Kognitif",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Membaca petunjuk sederhana.",
+    "menit": "15–20 menit",
+    "bahan": [
+     "Kertas",
+     "Pensil",
+     "Benda kejutan"
+    ],
+    "langkah": [
+     "Gambar peta rumah.",
+     "Tandai tempat harta.",
+     "Anak mencari dengan peta.",
+     "Tukar peran."
+    ],
+    "ucapan": "Belok di meja, lalu?",
+    "aman": "Sembunyikan di tempat yang mudah dijangkau.",
+    "mudah": "Satu petunjuk.",
+    "sulit": "Tiga petunjuk.",
+    "gambar": "pin"
+   },
+   "sumber": [
+    {
+     "nama": "Kepka BSKAP 046/2025",
+     "url": "https://bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-surat-untuk-nenek",
+   "jenis": "aktivitas",
+   "judul": "Surat untuk Nenek",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Sosial dan bahasa",
+     "Agama dan budi pekerti"
+    ],
+    "tujuan": "Menulis dengan tujuan.",
+    "menit": "15 menit",
+    "bahan": [
+     "Kertas",
+     "Pensil warna"
+    ],
+    "langkah": [
+     "Tanya apa yang ingin disampaikan.",
+     "Anak menggambar.",
+     "Tulis kata pilihannya.",
+     "Kirim atau foto."
+    ],
+    "ucapan": "Mau bilang apa ke Nenek?",
+    "aman": "Jangan memaksa ejaan yang benar.",
+    "mudah": "Gambar dan nama.",
+    "sulit": "Tulis satu kalimat.",
+    "gambar": "buku"
+   },
+   "sumber": [
+    {
+     "nama": "Daftar perkembangan CDC, 5 tahun",
+     "url": "https://www.cdc.gov/act-early/milestones/5-years.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-tenggelam-atau-mengapung",
+   "jenis": "aktivitas",
+   "judul": "Tenggelam atau mengapung",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Kognitif",
+     "Sikap belajar"
+    ],
+    "tujuan": "Menebak dan menguji.",
+    "menit": "15 menit",
+    "bahan": [
+     "Baskom air dangkal",
+     "5 benda besar"
+    ],
+    "langkah": [
+     "Tebak dulu.",
+     "Masukkan satu per satu.",
+     "Kelompokkan hasilnya."
+    ],
+    "ucapan": "Menurutmu mengapung?",
+    "aman": "Diawasi terus, lalu kosongkan airnya.",
+    "mudah": "Tiga benda.",
+    "sulit": "Buat perahu dari kertas aluminium.",
+    "gambar": "ikan"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 53",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-segi-empat-di-sekitarku",
+   "jenis": "aktivitas",
+   "judul": "Segi empat di sekitarku",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Kognitif",
+     "Motorik dan perawatan diri"
+    ],
+    "tujuan": "Mengenal dan menggambar bentuk.",
+    "menit": "10 menit",
+    "bahan": [
+     "Kertas",
+     "Pensil"
+    ],
+    "langkah": [
+     "Cari benda segi empat.",
+     "Gambar bentuknya.",
+     "Hitung sisinya."
+    ],
+    "ucapan": "Sisinya ada berapa?",
+    "aman": "Ambil benda yang aman.",
+    "mudah": "Jiplak benda.",
+    "sulit": "Gabungkan jadi robot.",
+    "gambar": "kardus"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 53",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-tolong-menolong-hari-ini",
+   "jenis": "aktivitas",
+   "judul": "Tolong-menolong hari ini",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Agama dan budi pekerti",
+     "Kematangan emosi"
+    ],
+    "tujuan": "Menunjukkan simpati.",
+    "menit": "Sepanjang hari",
+    "bahan": [],
+    "langkah": [
+     "Pilih satu orang untuk dibantu.",
+     "Tanya apa yang ia butuhkan.",
+     "Lakukan bersama.",
+     "Ceritakan rasanya."
+    ],
+    "ucapan": "Siapa yang bisa kita bantu?",
+    "aman": "Pilih bantuan yang aman untuk anak.",
+    "mudah": "Membantu di rumah.",
+    "sulit": "Membantu tetangga bersama Anda.",
+    "gambar": "hati"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 53",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-buat-aturan-main",
+   "jenis": "aktivitas",
+   "judul": "Buat aturan main",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Kematangan emosi",
+     "Sosial dan bahasa"
+    ],
+    "tujuan": "Mengikuti dan membuat aturan.",
+    "menit": "15 menit",
+    "bahan": [
+     "Bola atau kartu gambar"
+    ],
+    "langkah": [
+     "Anak mengusulkan permainan.",
+     "Tentukan tiga aturan.",
+     "Main, lalu perbaiki aturannya."
+    ],
+    "ucapan": "Aturannya adil tidak?",
+    "aman": "Pilih permainan yang aman.",
+    "mudah": "Dua aturan.",
+    "sulit": "Tulis atau gambar aturannya.",
+    "gambar": "bintang"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 53",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "aktivitas-60-bantu-siapkan-bekal",
+   "jenis": "aktivitas",
+   "judul": "Bantu siapkan bekal",
+   "usia_min": 60,
+   "usia_maks": 73,
+   "isi": {
+    "latih": [
+     "Motorik dan perawatan diri",
+     "Sikap belajar"
+    ],
+    "tujuan": "Merencanakan dan mandiri.",
+    "menit": "15 menit",
+    "bahan": [
+     "Kotak bekal",
+     "Makanan siap santap"
+    ],
+    "langkah": [
+     "Cuci tangan.",
+     "Pilih isi bekal.",
+     "Susun di kotak.",
+     "Bereskan meja."
+    ],
+    "ucapan": "Bekalnya mau isi apa?",
+    "aman": "Pisau dan makanan panas ditangani orang dewasa.",
+    "mudah": "Pilih satu isi.",
+    "sulit": "Susun menu untuk besok.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 53",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  }
+ ]
+}
