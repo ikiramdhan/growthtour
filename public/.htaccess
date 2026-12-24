@@ -23,3 +23,12 @@
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L]
 </IfModule>
+
+AddType application/manifest+json .webmanifest
+
+# Selalu cek versi baru supaya pembaruan aplikasi tidak tertahan di cache.
+<IfModule mod_headers.c>
+    <FilesMatch "^(sw\.js|manifest\.webmanifest|app\.css|app\.js|inti\.js|simpan\.js|halaman\.css)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
