@@ -42,7 +42,7 @@ php artisan kelola:admin email@anda.id
 
 ## Materi
 
-Materi tidak disimpan di repo ini. Impor file JSON lewat `/kelola` atau `php artisan materi:impor file.json`. Semua masuk sebagai draf. Materi kesehatan terbit setelah punya nama peninjau dan tanggal tinjauan, atau atas keputusan pemilik dengan label "Belum ditinjau tenaga kesehatan". Resep selalu butuh peninjau, takaran, langkah, dan tekstur.
+Resep Kemenkes yang sudah terbit ada di `database/materi`. Materi lain tidak disimpan di repo ini. Impor file JSON lewat `/kelola` atau `php artisan materi:impor file.json`. Semua masuk sebagai draf. Materi kesehatan terbit setelah punya nama peninjau dan tanggal tinjauan, atau atas keputusan pemilik dengan label "Belum ditinjau tenaga kesehatan". Resep selalu butuh takaran, langkah, dan tekstur; tanpa peninjau, takarannya harus dari sumber resmi.
 
 ## Uji
 

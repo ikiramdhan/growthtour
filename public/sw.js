@@ -1,6 +1,6 @@
 // Menyimpan kerangka aplikasi supaya tetap terbuka tanpa internet, termasuk halaman tanda bahaya.
 // Naikkan VERSI setiap kali isi public/aplikasi atau public/gambar berubah.
-const VERSI = 'gt-2';
+const VERSI = 'gt-3';
 const KERANGKA = [
   "/",
   "/manifest.webmanifest",

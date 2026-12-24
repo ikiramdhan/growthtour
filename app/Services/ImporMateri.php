@@ -61,7 +61,7 @@ class ImporMateri
         $boleh = ['present', 'nullable', 'string', 'max:2000'];
         $aturan = match ($jenis) {
             'aktivitas' => ['latih' => ['required', 'array'], 'latih.*' => $teks, 'tujuan' => $teks, 'menit' => $teks, 'bahan' => ['present', 'array'], 'bahan.*' => $teks, 'langkah' => ['required', 'array'], 'langkah.*' => $teks, 'ucapan' => $teks, 'aman' => $teks, 'mudah' => $teks, 'sulit' => $teks, 'gambar' => $teks],
-            'resep' => ['bahan' => ['required', 'array'], 'bahan.*.nama' => $teks, 'bahan.*.takaran' => $boleh, 'alergen' => ['present', 'array'], 'alergen.*' => $teks, 'cek' => $teks, 'langkah' => ['present', 'array'], 'langkah.*' => $teks, 'tekstur' => $boleh, 'pantangan' => $teks, 'gambar' => $teks],
+            'resep' => ['bahan' => ['required', 'array'], 'bahan.*.nama' => $teks, 'bahan.*.takaran' => $boleh, 'alergen' => ['present', 'array'], 'alergen.*' => $teks, 'cek' => $teks, 'langkah' => ['present', 'array'], 'langkah.*' => $teks, 'tekstur' => $boleh, 'pantangan' => $teks, 'gambar' => $teks, 'resmi' => ['nullable', 'string', 'max:200'], 'porsi' => ['nullable', 'integer', 'min:1', 'max:50']],
             'panduan' => ['gambar' => $teks, 'poin' => ['required', 'array'], 'poin.*' => $teks],
             'imunisasi' => ['jadwal' => ['required', 'array'], 'jadwal.*.bulan' => ['required', 'integer', 'min:0', 'max:216'], 'jadwal.*.usia' => $teks, 'jadwal.*.vaksin' => $teks, 'catatan' => $teks],
             'bahaya' => ['urut' => ['required', 'integer'], 'tanda' => ['required', 'array'], 'tanda.*' => $teks],

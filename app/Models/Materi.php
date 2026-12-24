@@ -39,10 +39,10 @@ class Materi extends Model
         return $this->jenis !== 'aktivitas';
     }
 
-    /** Pemilik boleh menerbitkan tanpa tinjauan, dengan label terbuka di aplikasi. Resep tidak pernah boleh. */
+    /** Pemilik boleh menerbitkan tanpa tinjauan, dengan label terbuka di aplikasi. Resep hanya kalau takarannya dari sumber resmi. */
     public function bolehTanpaTinjauan(): bool
     {
-        return $this->perluPeninjau() && $this->jenis !== 'resep';
+        return $this->perluPeninjau() && ($this->jenis !== 'resep' || filled($this->isi['resmi'] ?? null));
     }
 
     /** @return list<string> */
@@ -77,6 +77,6 @@ class Materi extends Model
     {
         $q->where('status', 'terbit')->where(fn (Builder $q) => $q->where('jenis', 'aktivitas')->orWhere(
             fn (Builder $q) => $q->whereNotNull('peninjau')->where('peninjau', '!=', '')->whereNotNull('ditinjau_pada')
-        )->orWhere(fn (Builder $q) => $q->where('tanpa_tinjauan', true)->where('jenis', '!=', 'resep')));
+        )->orWhere(fn (Builder $q) => $q->where('tanpa_tinjauan', true)));
     }
 }

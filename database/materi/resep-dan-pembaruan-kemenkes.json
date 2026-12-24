@@ -1,0 +1,1425 @@
+{
+ "format": "growthtour-materi",
+ "versi": 1,
+ "materi": [
+  {
+   "kunci": "resep-kemenkes-bubur-singkong-ikan-dan-ayam",
+   "jenis": "resep",
+   "judul": "Bubur singkong ikan dan ayam",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Singkong putih, rebus dan haluskan",
+      "takaran": "75 g"
+     },
+     {
+      "nama": "Daging ikan kembung cincang",
+      "takaran": "15 g (2 sdm datar)"
+     },
+     {
+      "nama": "Daging ayam cincang rebus",
+      "takaran": "15 g"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "250 ml"
+     },
+     {
+      "nama": "Bayam, potong halus",
+      "takaran": "20 g (2 sdm)"
+     },
+     {
+      "nama": "Minyak kelapa",
+      "takaran": "5 g (1 sdt)"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Daun salam",
+      "takaran": "1 lembar"
+     },
+     {
+      "nama": "Serai",
+      "takaran": "1 batang"
+     }
+    ],
+    "alergen": [
+     "Ikan"
+    ],
+    "cek": "Raba duri ikan dua kali. Singkong harus matang sampai lunak. Sari jeruk di resep asli tidak kami cantumkan.",
+    "langkah": [
+     "Haluskan bawang, lalu tumis dengan minyak, salam, dan serai.",
+     "Masukkan kaldu, singkong, ikan, dan ayam. Masak sampai ikan dan ayam matang.",
+     "Masukkan bayam, masak sampai empuk.",
+     "Angkat salam dan serai. Saring halus atau blender."
+    ],
+    "tekstur": "Halus dan kental, disaring atau diblender.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 11",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-bubur-soto-ayam-santan",
+   "jenis": "resep",
+   "judul": "Bubur soto ayam santan",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "60 g (6 sdm)"
+     },
+     {
+      "nama": "Daging ayam cincang",
+      "takaran": "45 g (4,5 sdm)"
+     },
+     {
+      "nama": "Tahu",
+      "takaran": "30 g (1 buah kecil)"
+     },
+     {
+      "nama": "Labu siam",
+      "takaran": "30 g (3 sdm)"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "15 g (1,5 sdm)"
+     },
+     {
+      "nama": "Santan",
+      "takaran": "30 ml (3 sdm)"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "300 ml"
+     },
+     {
+      "nama": "Minyak goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Kunyit",
+      "takaran": "1 cm"
+     },
+     {
+      "nama": "Jahe",
+      "takaran": "1 cm"
+     },
+     {
+      "nama": "Daun salam",
+      "takaran": "1 lembar"
+     },
+     {
+      "nama": "Daun jeruk",
+      "takaran": "1 lembar"
+     },
+     {
+      "nama": "Serai",
+      "takaran": "1 batang"
+     }
+    ],
+    "alergen": [
+     "Kedelai"
+    ],
+    "cek": "Sari jeruk di resep asli tidak kami cantumkan.",
+    "langkah": [
+     "Haluskan bawang, kunyit, dan jahe, lalu tumis.",
+     "Masukkan ayam, masak sampai berubah warna.",
+     "Tambahkan kaldu, santan, dan daun-daunan. Masak sampai mendidih.",
+     "Masukkan nasi, tahu, labu siam, dan wortel. Masak sampai empuk.",
+     "Angkat daun dan serai, lalu haluskan."
+    ],
+    "tekstur": "Halus dan kental, disaring atau diblender.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 12",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-bubur-sup-ayam-telur-kacang-merah",
+   "jenis": "resep",
+   "judul": "Bubur sup ayam telur kacang merah",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi",
+      "takaran": "50 g (6 sdm)"
+     },
+     {
+      "nama": "Daging ayam cincang",
+      "takaran": "30 g (3 sdm)"
+     },
+     {
+      "nama": "Telur ayam",
+      "takaran": "25 g (1/2 butir)"
+     },
+     {
+      "nama": "Kacang merah",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Buncis",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Daun bawang",
+      "takaran": "10 g (1 batang)"
+     },
+     {
+      "nama": "Seledri",
+      "takaran": "1 batang"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "300 ml"
+     },
+     {
+      "nama": "Minyak untuk menumis",
+      "takaran": "2,5 g (1/2 sdt)"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "2 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "2 siung"
+     }
+    ],
+    "alergen": [
+     "Telur"
+    ],
+    "cek": "Kacang merah tidak boleh keras atau tersisa utuh. Sari jeruk di resep asli tidak kami cantumkan.",
+    "langkah": [
+     "Rebus kacang merah dalam kaldu sampai benar-benar empuk.",
+     "Haluskan bawang, tumis, lalu masak ayam sampai matang. Masukkan ke kaldu.",
+     "Tambahkan nasi, buncis, wortel, daun bawang, dan seledri. Masak sampai empuk.",
+     "Tuang telur kocok, aduk sampai matang padat.",
+     "Haluskan."
+    ],
+    "tekstur": "Halus dan kental, disaring atau diblender.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 13",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-bubur-kanji-rumbi-ayam-udang",
+   "jenis": "resep",
+   "judul": "Bubur kanji rumbi ayam udang",
+   "usia_min": 6,
+   "usia_maks": 9,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "60 g (6 sdm)"
+     },
+     {
+      "nama": "Dada ayam",
+      "takaran": "30 g (3 sdm)"
+     },
+     {
+      "nama": "Udang segar",
+      "takaran": "20 g"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "15 g"
+     },
+     {
+      "nama": "Jagung pipil",
+      "takaran": "15 g"
+     },
+     {
+      "nama": "Santan",
+      "takaran": "15 ml"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "350 ml"
+     },
+     {
+      "nama": "Daun pandan",
+      "takaran": "2 lembar"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Ketumbar",
+      "takaran": "1 g"
+     },
+     {
+      "nama": "Merica",
+      "takaran": "1/4 sdt"
+     },
+     {
+      "nama": "Jintan dan adas",
+      "takaran": "1/4 sdt"
+     },
+     {
+      "nama": "Kayu manis",
+      "takaran": "1 cm"
+     },
+     {
+      "nama": "Kapulaga",
+      "takaran": "1/2 buah"
+     },
+     {
+      "nama": "Cengkih",
+      "takaran": "1 buah"
+     },
+     {
+      "nama": "Pekak",
+      "takaran": "1/4 buah"
+     },
+     {
+      "nama": "Pala",
+      "takaran": "seujung jari"
+     }
+    ],
+    "alergen": [
+     "Udang"
+    ],
+    "cek": "Harus disaring karena ada jagung dan rempah. Pastikan kulit dan urat udang bersih.",
+    "langkah": [
+     "Rebus ayam, lalu potong kecil. Rebus udang dalam kaldu sampai matang, kupas, dan cincang.",
+     "Haluskan bumbu, tumis bersama pandan.",
+     "Tambahkan kaldu dan nasi, masak sampai menjadi bubur.",
+     "Masukkan santan, ayam, udang, wortel, dan jagung. Masak sampai empuk.",
+     "Angkat pandan, lalu saring halus."
+    ],
+    "tekstur": "Halus dan kental, disaring atau diblender.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 14",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-tim-ayam-lele-cincang",
+   "jenis": "resep",
+   "judul": "Nasi tim ayam lele cincang",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "100 g (10 sdm)"
+     },
+     {
+      "nama": "Daging ayam cincang",
+      "takaran": "30 g (3 sdm)"
+     },
+     {
+      "nama": "Daging ikan lele",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Santan kental",
+      "takaran": "10 ml (1 sdm)"
+     },
+     {
+      "nama": "Minyak goreng",
+      "takaran": "5 ml (1 sdt)"
+     },
+     {
+      "nama": "Bawang bombai, iris halus",
+      "takaran": "1,5 sdm"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "200 ml"
+     }
+    ],
+    "alergen": [
+     "Ikan"
+    ],
+    "cek": "Raba duri lele dua kali. Wortel harus hancur saat ditekan jari.",
+    "langkah": [
+     "Masukkan nasi, ayam, lele, bawang, minyak, dan santan ke mangkuk tim.",
+     "Tuang kaldu, lalu tambahkan wortel.",
+     "Kukus sampai semua lunak dan matang.",
+     "Lumatkan atau cincang sesuai kemampuan anak."
+    ],
+    "tekstur": "Lembut, dicincang halus.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 20",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-tim-ikan-telur-sayuran",
+   "jenis": "resep",
+   "judul": "Nasi tim ikan telur sayuran",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi",
+      "takaran": "100 g (10 sdm)"
+     },
+     {
+      "nama": "Ikan kembung tanpa duri",
+      "takaran": "30 g (3 sdm)"
+     },
+     {
+      "nama": "Telur puyuh, kocok",
+      "takaran": "30 g (3 butir)"
+     },
+     {
+      "nama": "Sawi hijau, iris",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Tomat, cincang",
+      "takaran": "20 g (2 sdm)"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "300 ml"
+     },
+     {
+      "nama": "Minyak kelapa",
+      "takaran": "7,5 ml (1,5 sdt)"
+     }
+    ],
+    "alergen": [
+     "Ikan",
+     "Telur"
+    ],
+    "cek": "Raba duri ikan dua kali. Iris sawi halus supaya tidak panjang.",
+    "langkah": [
+     "Masak kaldu, nasi, minyak, dan ikan sampai menjadi bubur.",
+     "Masukkan sawi dan tomat, masak sampai empuk.",
+     "Tuang telur kocok sambil diaduk sampai matang padat."
+    ],
+    "tekstur": "Bubur lembut.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 22",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-tim-bubur-manado-daging-udang",
+   "jenis": "resep",
+   "judul": "Tim bubur Manado daging udang",
+   "usia_min": 9,
+   "usia_maks": 12,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "50 g (5 sdm)"
+     },
+     {
+      "nama": "Labu kuning, potong dadu",
+      "takaran": "40 g (4 sdm)"
+     },
+     {
+      "nama": "Daging sapi cincang",
+      "takaran": "40 g (4 sdm)"
+     },
+     {
+      "nama": "Udang kupas",
+      "takaran": "30 g (3 ekor)"
+     },
+     {
+      "nama": "Jagung pipil",
+      "takaran": "20 g (2 sdm)"
+     },
+     {
+      "nama": "Bayam",
+      "takaran": "10 g (1 sdm)"
+     },
+     {
+      "nama": "Daun bawang, iris",
+      "takaran": "10 g (1 batang)"
+     },
+     {
+      "nama": "Kaldu daging",
+      "takaran": "100 ml"
+     },
+     {
+      "nama": "Minyak goreng",
+      "takaran": "5 ml (1 sdt)"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "1 siung"
+     }
+    ],
+    "alergen": [
+     "Udang"
+    ],
+    "cek": "Haluskan jagung, jangan disajikan utuh karena bisa membuat tersedak. Garam di resep asli kami hilangkan.",
+    "langkah": [
+     "Haluskan bawang, lalu tumis.",
+     "Masukkan daging dan udang cincang, masak sampai berubah warna.",
+     "Tuang kaldu, masak sampai mendidih.",
+     "Masukkan nasi, labu, jagung, bayam, dan daun bawang. Masak sampai empuk dan kuahnya menyusut.",
+     "Lumatkan atau cincang halus."
+    ],
+    "tekstur": "Lembut, dicincang halus.",
+    "pantangan": "Tanpa tambahan garam, gula, kaldu blok, atau madu. Kaldu dibuat sendiri tanpa garam.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 23",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-sup-bola-tahu-ayam-telur-puyuh",
+   "jenis": "resep",
+   "judul": "Nasi sup bola tahu ayam telur puyuh",
+   "usia_min": 12,
+   "usia_maks": 24,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "150 g"
+     },
+     {
+      "nama": "Tahu putih",
+      "takaran": "45 g"
+     },
+     {
+      "nama": "Daging ayam cincang",
+      "takaran": "60 g"
+     },
+     {
+      "nama": "Telur puyuh rebus",
+      "takaran": "60 g (6 butir)"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Jagung pipil",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Brokoli",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Tepung tapioka",
+      "takaran": "15 g"
+     },
+     {
+      "nama": "Bawang merah goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Bawang putih goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Daun bawang",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Seledri",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Air",
+      "takaran": "secukupnya"
+     }
+    ],
+    "alergen": [
+     "Kedelai",
+     "Telur"
+    ],
+    "cek": "Belah bola tahu dan telur puyuh menjadi potongan kecil, jangan disajikan bulat. Haluskan jagung.",
+    "langkah": [
+     "Haluskan tahu, ayam, bawang goreng, dan tapioka. Bentuk bola kecil.",
+     "Rebus bola dalam air mendidih sampai mengapung dan matang.",
+     "Masukkan wortel dan jagung, lalu brokoli dan telur puyuh. Masak sampai empuk.",
+     "Tambahkan daun bawang dan seledri. Sajikan dengan nasi."
+    ],
+    "tekstur": "Makanan keluarga yang lunak, dipotong kecil.",
+    "pantangan": "Tanpa tambahan garam, gula, atau kaldu blok. Resep aslinya memakai garam dan gula secukupnya; kami hilangkan untuk anak di bawah 2 tahun.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 27",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-sup-nila-labu-kuning-telur-puyuh",
+   "jenis": "resep",
+   "judul": "Sup nila labu kuning telur puyuh",
+   "usia_min": 12,
+   "usia_maks": 24,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "150 g"
+     },
+     {
+      "nama": "Ikan nila kukus, suwir",
+      "takaran": "120 g"
+     },
+     {
+      "nama": "Kentang",
+      "takaran": "70 g"
+     },
+     {
+      "nama": "Labu kuning",
+      "takaran": "50 g"
+     },
+     {
+      "nama": "Telur puyuh rebus",
+      "takaran": "60 g (6 butir)"
+     },
+     {
+      "nama": "Kacang merah",
+      "takaran": "15 g"
+     },
+     {
+      "nama": "Tomat",
+      "takaran": "45 g"
+     },
+     {
+      "nama": "Daun bawang",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Bawang merah goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Bawang putih goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Kaldu ayam",
+      "takaran": "150 ml"
+     }
+    ],
+    "alergen": [
+     "Ikan",
+     "Telur"
+    ],
+    "cek": "Raba duri ikan dua kali. Potong kecil telur puyuh dan lumatkan kacang merah.",
+    "langkah": [
+     "Rebus kacang merah sampai benar-benar empuk.",
+     "Masak kaldu dengan kentang, kacang merah, dan labu sampai empuk.",
+     "Masukkan ikan dan bawang goreng.",
+     "Tambahkan tomat, daun bawang, dan telur puyuh. Masak sebentar.",
+     "Sajikan dengan nasi."
+    ],
+    "tekstur": "Makanan keluarga yang lunak, dipotong kecil.",
+    "pantangan": "Tanpa tambahan garam, gula, atau kaldu blok. Resep aslinya memakai garam dan gula secukupnya; kami hilangkan untuk anak di bawah 2 tahun.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 29",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-ikan-kuah-kuning",
+   "jenis": "resep",
+   "judul": "Nasi ikan kuah kuning",
+   "usia_min": 12,
+   "usia_maks": 24,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi",
+      "takaran": "150 g"
+     },
+     {
+      "nama": "Ikan kembung",
+      "takaran": "360 g (3 ekor)"
+     },
+     {
+      "nama": "Labu siam",
+      "takaran": "75 g"
+     },
+     {
+      "nama": "Tempe",
+      "takaran": "75 g"
+     },
+     {
+      "nama": "Tomat besar",
+      "takaran": "60 g"
+     },
+     {
+      "nama": "Santan",
+      "takaran": "35 ml"
+     },
+     {
+      "nama": "Air",
+      "takaran": "750 ml"
+     },
+     {
+      "nama": "Minyak goreng",
+      "takaran": "15 ml"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "5 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "3 siung"
+     },
+     {
+      "nama": "Kemiri",
+      "takaran": "3 buah"
+     },
+     {
+      "nama": "Jahe",
+      "takaran": "2 cm"
+     },
+     {
+      "nama": "Kunyit",
+      "takaran": "2 cm"
+     },
+     {
+      "nama": "Lengkuas",
+      "takaran": "2 cm"
+     },
+     {
+      "nama": "Daun salam",
+      "takaran": "2 lembar"
+     },
+     {
+      "nama": "Serai",
+      "takaran": "1 batang"
+     },
+     {
+      "nama": "Jeruk nipis",
+      "takaran": "2 buah"
+     }
+    ],
+    "alergen": [
+     "Ikan",
+     "Kedelai"
+    ],
+    "cek": "Ikan kembung banyak durinya. Suwir halus dan raba dua kali sebelum disajikan.",
+    "langkah": [
+     "Lumuri ikan dengan jeruk nipis, bilas, lalu goreng sampai matang.",
+     "Haluskan bawang, kemiri, jahe, dan kunyit. Tumis bersama serai, salam, dan lengkuas.",
+     "Tuang air, masukkan labu siam dan tempe. Masak sampai empuk.",
+     "Tambahkan santan, ikan, dan tomat. Masak sebentar.",
+     "Suwir ikan dan sajikan dengan nasi."
+    ],
+    "tekstur": "Makanan keluarga yang lunak, dipotong kecil.",
+    "pantangan": "Tanpa tambahan garam, gula, atau kaldu blok. Resep aslinya memakai garam dan gula secukupnya; kami hilangkan untuk anak di bawah 2 tahun.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 30",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nugget-tempe-ayam-sayuran",
+   "jenis": "resep",
+   "judul": "Nugget tempe ayam sayuran",
+   "usia_min": 12,
+   "usia_maks": 24,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 10,
+    "bahan": [
+     {
+      "nama": "Tempe",
+      "takaran": "200 g"
+     },
+     {
+      "nama": "Daging ayam cincang",
+      "takaran": "100 g"
+     },
+     {
+      "nama": "Telur ayam",
+      "takaran": "100 g (2 butir)"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "50 g"
+     },
+     {
+      "nama": "Keju parut",
+      "takaran": "50 g"
+     },
+     {
+      "nama": "Daun bawang",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Bawang goreng halus",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Bawang putih halus",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Tepung terigu",
+      "takaran": "20 g"
+     },
+     {
+      "nama": "Tepung tapioka",
+      "takaran": "20 g"
+     },
+     {
+      "nama": "Pelapis, tepung terigu",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Pelapis, air",
+      "takaran": "100 ml"
+     },
+     {
+      "nama": "Pelapis, tepung panir",
+      "takaran": "100 g"
+     },
+     {
+      "nama": "Minyak",
+      "takaran": "secukupnya"
+     }
+    ],
+    "alergen": [
+     "Kedelai",
+     "Telur",
+     "Susu",
+     "Gandum"
+    ],
+    "cek": "Potong kecil dan dinginkan dulu. Keju sudah mengandung garam.",
+    "langkah": [
+     "Haluskan tempe, lalu campur dengan semua bahan adonan.",
+     "Kukus dalam loyang berminyak sekitar 30 menit.",
+     "Dinginkan, lalu potong.",
+     "Celupkan ke larutan terigu, gulingkan di panir.",
+     "Goreng sampai matang."
+    ],
+    "tekstur": "Lunak di dalam, dipotong kecil.",
+    "pantangan": "Tanpa tambahan garam, gula, atau kaldu blok.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 31",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    },
+    {
+     "nama": "CDC, bahaya tersedak",
+     "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-lele-katsu",
+   "jenis": "resep",
+   "judul": "Nasi lele katsu",
+   "usia_min": 24,
+   "usia_maks": 60,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "300 g"
+     },
+     {
+      "nama": "Lele tanpa duri",
+      "takaran": "120 g"
+     },
+     {
+      "nama": "Tepung terigu",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Tepung jagung",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Tepung roti",
+      "takaran": "50 g"
+     },
+     {
+      "nama": "Telur",
+      "takaran": "50 g (1 butir)"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Brokoli",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Jagung pipil",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Bawang bombai",
+      "takaran": "15 g"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "3 g (1 siung)"
+     },
+     {
+      "nama": "Minyak, garam, merica",
+      "takaran": "secukupnya"
+     }
+    ],
+    "alergen": [
+     "Ikan",
+     "Telur",
+     "Gandum"
+    ],
+    "cek": "Raba duri lele. Potong seukuran suapan anak.",
+    "langkah": [
+     "Iris lele tipis menjadi 3 bagian, bumbui sedikit, diamkan 15 menit.",
+     "Campur terigu, tepung jagung, telur, dan sedikit air.",
+     "Celupkan lele, lapisi tepung roti, lalu goreng sampai matang.",
+     "Tumis bawang, masukkan wortel dan jagung dengan sedikit air, lalu brokoli.",
+     "Sajikan dengan nasi."
+    ],
+    "tekstur": "Makanan keluarga.",
+    "pantangan": "Batasi garam, gula, dan kecap. Tanpa kacang utuh.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-bakar-ayam-santan",
+   "jenis": "resep",
+   "judul": "Nasi bakar ayam santan",
+   "usia_min": 24,
+   "usia_maks": 60,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Beras putih",
+      "takaran": "150 g"
+     },
+     {
+      "nama": "Bawang putih goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Bawang merah goreng",
+      "takaran": "5 g"
+     },
+     {
+      "nama": "Margarin",
+      "takaran": "10 g"
+     },
+     {
+      "nama": "Dada ayam",
+      "takaran": "120 g"
+     },
+     {
+      "nama": "Tahu",
+      "takaran": "60 g"
+     },
+     {
+      "nama": "Udang",
+      "takaran": "60 g (6 ekor)"
+     },
+     {
+      "nama": "Bayam",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Wortel",
+      "takaran": "30 g"
+     },
+     {
+      "nama": "Santan kental",
+      "takaran": "50 ml"
+     },
+     {
+      "nama": "Bawang merah",
+      "takaran": "6 siung"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "4 siung"
+     },
+     {
+      "nama": "Kemiri",
+      "takaran": "4 buah"
+     },
+     {
+      "nama": "Ketumbar",
+      "takaran": "1 sdt"
+     },
+     {
+      "nama": "Jintan",
+      "takaran": "1/2 sdt"
+     },
+     {
+      "nama": "Jahe",
+      "takaran": "1 cm"
+     },
+     {
+      "nama": "Minyak goreng",
+      "takaran": "20 g"
+     },
+     {
+      "nama": "Daun salam",
+      "takaran": "2 lembar"
+     },
+     {
+      "nama": "Daun jeruk",
+      "takaran": "3 lembar"
+     },
+     {
+      "nama": "Serai",
+      "takaran": "2 batang"
+     },
+     {
+      "nama": "Daun pandan",
+      "takaran": "1 lembar"
+     },
+     {
+      "nama": "Garam dan merica",
+      "takaran": "secukupnya"
+     }
+    ],
+    "alergen": [
+     "Udang",
+     "Kedelai"
+    ],
+    "cek": "Buang daun, serai, dan jahe sebelum dibungkus. Dinginkan dulu sebelum diberikan.",
+    "langkah": [
+     "Masak beras dengan margarin, bawang goreng, pandan, serta sebagian salam, serai, dan daun jeruk.",
+     "Haluskan bumbu, lalu tumis dengan jahe dan sisa daun.",
+     "Masukkan ayam dan udang, lalu santan dan sedikit air. Masak sampai matang.",
+     "Tambahkan tahu, wortel, dan bayam. Masak sampai santan menyusut.",
+     "Bungkus nasi dan isian dengan daun pisang, kukus 10 menit, lalu panggang 10 menit."
+    ],
+    "tekstur": "Makanan keluarga.",
+    "pantangan": "Batasi garam, gula, dan kecap. Tanpa kacang utuh. Gula dan kaldu jamur di resep asli tidak kami cantumkan.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 35-36",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "resep-kemenkes-nasi-ayam-kecap-sayur",
+   "jenis": "resep",
+   "judul": "Nasi ayam kecap sayur",
+   "usia_min": 24,
+   "usia_maks": 60,
+   "isi": {
+    "resmi": "Kemenkes, Resep Makanan Lokal 2023",
+    "porsi": 3,
+    "bahan": [
+     {
+      "nama": "Nasi putih",
+      "takaran": "300 g"
+     },
+     {
+      "nama": "Dada ayam",
+      "takaran": "120 g"
+     },
+     {
+      "nama": "Telur puyuh rebus",
+      "takaran": "60 g (6 butir)"
+     },
+     {
+      "nama": "Tahu putih",
+      "takaran": "150 g"
+     },
+     {
+      "nama": "Pakcoy",
+      "takaran": "100 g"
+     },
+     {
+      "nama": "Kecap manis",
+      "takaran": "40 g"
+     },
+     {
+      "nama": "Air",
+      "takaran": "50 ml"
+     },
+     {
+      "nama": "Minyak",
+      "takaran": "20 g"
+     },
+     {
+      "nama": "Bawang putih",
+      "takaran": "1 siung"
+     },
+     {
+      "nama": "Bawang bombai",
+      "takaran": "1/4 buah"
+     },
+     {
+      "nama": "Daun bawang",
+      "takaran": "secukupnya"
+     }
+    ],
+    "alergen": [
+     "Telur",
+     "Kedelai",
+     "Gandum"
+    ],
+    "cek": "Belah telur puyuh sebelum disajikan. Kecap sudah asin dan manis, jadi tidak perlu tambahan garam dan gula.",
+    "langkah": [
+     "Tumis bawang putih dan bawang bombai.",
+     "Masukkan ayam, masak sampai berubah warna.",
+     "Tambahkan tahu, telur, pakcoy, kecap, dan air. Masak sampai matang.",
+     "Masukkan daun bawang. Sajikan dengan nasi."
+    ],
+    "tekstur": "Makanan keluarga.",
+    "pantangan": "Batasi garam, gula, dan kecap. Tanpa kacang utuh.",
+    "gambar": "bubur"
+   },
+   "sumber": [
+    {
+     "nama": "Kemenkes, Ayo Sehat: resep MPASI",
+     "url": "https://ayosehat.kemkes.go.id/1000-hari-pertama-kehidupan/bayi"
+    },
+    {
+     "nama": "Kemenkes, Buku Resep Makanan Lokal 2023, hlm. 39",
+     "url": "https://ayosehat.kemkes.go.id/pub/files/d8a32723535961f3f2a6e44f0f8ba915.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dari resep Kemenkes"
+  },
+  {
+   "kunci": "bahaya-bayi-baru-lahir",
+   "jenis": "bahaya",
+   "judul": "Bayi baru lahir",
+   "usia_min": 0,
+   "usia_maks": 1,
+   "isi": {
+    "urut": 1,
+    "tanda": [
+     "Tidak mau menyusu",
+     "Kejang",
+     "Napas cepat atau sulit",
+     "Dingin atau lemah",
+     "Demam",
+     "Kulit atau mata kuning",
+     "Muntah atau diare",
+     "Menangis atau merintih terus-menerus",
+     "Tinja pucat",
+     "Tali pusat merah, bau, atau bernanah"
+    ]
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2024, hlm. 41",
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf"
+    },
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 37",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "bahaya-balita",
+   "jenis": "bahaya",
+   "judul": "Balita",
+   "usia_min": 1,
+   "usia_maks": 73,
+   "isi": {
+    "urut": 2,
+    "tanda": [
+     "Tidak bisa minum",
+     "Kejang",
+     "Sesak napas",
+     "Kulit membiru",
+     "Demam tinggi",
+     "Muntah atau diare",
+     "Perdarahan, termasuk di tinja",
+     "Bengkak nyeri di belakang telinga"
+    ]
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2024, hlm. 51",
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf"
+    },
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 38",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "bahaya-ibu-nifas",
+   "jenis": "bahaya",
+   "judul": "Ibu nifas",
+   "usia_min": 0,
+   "usia_maks": 73,
+   "isi": {
+    "urut": 3,
+    "tanda": [
+     "Perdarahan banyak dari jalan lahir",
+     "Cairan berbau dari jalan lahir",
+     "Sakit kepala, pandangan kabur, atau kejang",
+     "Nyeri ulu hati atau muntah",
+     "Bengkak di wajah, tangan, atau kaki",
+     "Demam lebih dari 2 hari",
+     "Payudara bengkak, merah, dan sakit",
+     "Tampak sedih, murung, atau menangis tanpa sebab"
+    ]
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2024, hlm. 27",
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf"
+    },
+    {
+     "nama": "Buku KIA Kemenkes 2021, hlm. 28",
+     "url": "https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Buku%20KIA%20Revisi%202021/download.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  },
+  {
+   "kunci": "panduan-menyusui-bayi-baru-lahir",
+   "jenis": "panduan",
+   "judul": "Menyusui bayi baru lahir",
+   "usia_min": 0,
+   "usia_maks": 6,
+   "isi": {
+    "gambar": "hati",
+    "poin": [
+     "Bayi menyusu sesering yang ia mau, sekitar 8 sampai 12 kali sehari atau lebih.",
+     "Bangunkan bayi yang tidur lebih dari 3 jam.",
+     "Sampai usia 6 bulan, bayi cukup diberi ASI."
+    ]
+   },
+   "sumber": [
+    {
+     "nama": "Buku KIA Kemenkes 2024, hlm. 35",
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf"
+    }
+   ],
+   "penyusun": "Growth Tour, dengan bantuan AI"
+  }
+ ]
+}

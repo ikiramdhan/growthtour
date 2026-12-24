@@ -157,4 +157,16 @@ class MateriTest extends TestCase
         $this->assertSame('terbit', $b->fresh()->status);
         $this->put("/kelola/materi/{$r->id}", array_merge($data, ['isi' => json_encode($r->isi)]))->assertSessionHasErrors('status');
     }
+
+    public function test_resep_resmi_yang_lengkap_boleh_terbit_tanpa_tinjauan(): void
+    {
+        app(ImporMateri::class)->jalankan(file_get_contents(database_path('materi/resep-dan-pembaruan-kemenkes.json')));
+        Materi::create($this->baris('resep'));
+        $lengkap = $this->baris('resep', ['kunci' => 'resep-karangan']);
+        $lengkap['isi'] = array_merge($lengkap['isi'], ['bahan' => [['nama' => 'Beras', 'takaran' => '1 g']], 'langkah' => ['Masak'], 'tekstur' => 'Halus']);
+        Materi::create($lengkap);
+        $this->artisan('materi:terbitkan-tanpa-tinjauan')->assertSuccessful();
+        $this->assertSame(14, Materi::where('jenis', 'resep')->where('status', 'terbit')->count());
+        $this->getJson('/api/materi')->assertJsonCount(18, 'materi');
+    }
 }
