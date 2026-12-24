@@ -2,7 +2,7 @@
 
 Aplikasi gratis yang menemani orang tua mengajar dan mengasuh anak dari lahir sampai 6 tahun: aktivitas harian, resep MPASI, dan panduan perawatan sesuai usia.
 
-Status: kerangka awal. Fitur aplikasi belum dibuat.
+Tampilan untuk orang tua ada di `/`, panel admin di `/kelola`.
 
 ## Teknologi
 
@@ -33,3 +33,26 @@ git pull && bash deploy.sh
 ```
 
 Hasil build tampilan (`public/build`) ikut disimpan di repo, jadi server tidak perlu Node.js.
+
+Pertama kali di server, buat admin (kata sandi ditanyakan, tidak tampil di layar):
+
+```bash
+php artisan kelola:admin email@anda.id
+```
+
+## Materi
+
+Materi tidak disimpan di repo ini. Impor file JSON lewat `/kelola` atau `php artisan materi:impor file.json`. Semua masuk sebagai draf. Resep dan materi kesehatan baru bisa terbit setelah punya nama peninjau dan tanggal tinjauan; resep juga butuh takaran, langkah, dan tekstur.
+
+## Uji
+
+```bash
+php artisan test
+node --test tests/js/*.mjs
+```
+
+## Gambar 3D
+
+Maskot dan benda di `public/gambar` dirender dari `alat/gambar3d/adegan.js` memakai Three.js, lalu disimpan sebagai WebP. Aplikasi tidak memuat Three.js.
+
+Setelah mengubah isi `public/aplikasi` atau `public/gambar`, naikkan `VERSI` di `public/sw.js` supaya ponsel pengguna mengambil versi baru.
